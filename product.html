@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Product — Sapphire Enterprise</title>
+  <meta name="description" content="Specifications, sizes, materials and finishes for Sapphire Enterprise panel hardware.">
+  <meta name="theme-color" content="#050913">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="product" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header data-site-header></header>
+
+  <main id="main">
+    <section class="page-hero" style="padding-bottom:48px">
+      <div class="hero-bg"><canvas class="shader" data-shader="beam" data-cx="0.3" data-cy="0.55" data-speed="0.8" aria-hidden="true"></canvas></div>
+      <div class="wrap pdp">
+        <div class="pdp-gallery">
+          <div class="pdp-stage" data-stage tabindex="0" aria-label="Product image. Click to zoom.">
+            <img data-main alt="">
+            <span class="hint" data-hint>Click to zoom</span>
+          </div>
+          <div class="pdp-thumbs" data-thumbs></div>
+        </div>
+        <div class="pdp-info">
+          <nav class="crumbs" aria-label="Breadcrumb" data-crumbs></nav>
+          <div class="pdp-badges"><span class="tag" data-part></span><span class="stock">Regular production item</span></div>
+          <h1 data-name></h1>
+          <p class="lede" data-desc></p>
+          <div class="keyfacts" data-keyfacts></div>
+          <div data-options></div>
+          <div class="buy-row">
+            <div class="qty"><button type="button" data-qty="-1" aria-label="Decrease quantity">−</button><input type="number" min="1" step="1" value="100" inputmode="numeric" aria-label="Quantity" data-qty-input><span>pcs</span><button type="button" data-qty="1" aria-label="Increase quantity">+</button></div>
+            <button class="btn btn-primary" style="flex:1" type="button" data-add-main>Add to quote list</button>
+          </div>
+          <ul class="assure">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Quoted within one working day</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg> Bulk &amp; OEM pricing from 100 pcs</li>
+            <li data-pair hidden></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="wrap spec-grid">
+        <div class="panel reveal">
+          <h2 class="h-s">Specifications</h2>
+          <table class="spec-table"><tbody data-specs></tbody></table>
+        </div>
+        <div class="panel reveal" style="--d:.08s">
+          <h2 class="h-s" data-drawing-title>Cut-out drawing</h2>
+          <div class="drawing grid-bg" data-drawing></div>
+          <p class="muted" style="font-size:14px">Need a DXF, PDF or STEP drawing? Ask for it in your quote request and we’ll send it with the price.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head"><h2 class="h-m" data-related-title>Related parts</h2><a class="link-arrow" data-related-link href="products.html">See all →</a></div>
+        <div class="rail" data-related></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="mobile-buy" data-mobile-buy>
+    <div><b data-mb-part></b><small data-mb-opt></small></div>
+    <button class="btn btn-primary" type="button" data-add-main>Add to quote</button>
+  </div>
+
+  <footer data-site-footer></footer>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages/product.js"></script>
+</body>
+</html>

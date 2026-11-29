@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Contact — Sapphire Enterprise</title>
+  <meta name="description" content="Call, WhatsApp or email Sapphire Enterprise sales, or visit the factory in Ahmedabad.">
+  <meta name="theme-color" content="#050913">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="contact" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header data-site-header></header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="hero-bg"><canvas class="shader" data-shader="flow" data-speed="0.7" aria-hidden="true"></canvas></div>
+      <div class="wrap">
+        <p class="eyebrow reveal">Contact</p>
+        <h1 class="h-l reveal" style="--d:.06s">Talk to a person,<br>not a ticket.</h1>
+        <p class="open-now reveal" style="--d:.1s" data-open></p>
+
+        <div class="contact-grid" style="margin-top:40px">
+          <div class="ways reveal" style="--d:.14s" data-ways></div>
+
+          <form class="panel reveal" style="--d:.2s" novalidate data-form>
+            <h2 class="h-s" style="margin-bottom:16px">Send a message</h2>
+            <p class="eyebrow" style="margin-bottom:10px">What’s it about?</p>
+            <div class="seg" role="radiogroup" aria-label="Topic" data-topics style="margin-bottom:20px"></div>
+            <div class="form">
+              <div class="field"><label for="c-name">Name <i>*</i></label><input class="input" id="c-name" name="name" required autocomplete="name"><span class="err"></span></div>
+              <div class="field"><label for="c-company">Company</label><input class="input" id="c-company" name="company" autocomplete="organization"></div>
+              <div class="field"><label for="c-email">Email <i>*</i></label><input class="input" id="c-email" name="email" type="email" required autocomplete="email"><span class="err"></span></div>
+              <div class="field"><label for="c-phone">Phone</label><input class="input" id="c-phone" name="phone" type="tel" autocomplete="tel" placeholder="e.g. +91 98…"></div>
+              <div class="field full"><label for="c-msg">Message <i>*</i></label><textarea class="textarea" id="c-msg" name="message" required placeholder="e.g. Need 500 × SEL-16 with keyed-alike option"></textarea><span class="err"></span></div>
+            </div>
+            <input type="hidden" name="topic" value="Quote" data-topic>
+            <button class="btn btn-primary" type="submit" style="margin-top:18px" data-submit>Send message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0" id="map">
+      <div class="wrap">
+        <div class="map grid-bg reveal">
+          <svg class="map-lines" viewBox="0 0 1200 380" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+            <path d="M-20 300C200 260 340 320 520 240S860 120 1220 160" stroke="#2A3654" stroke-width="10"/>
+            <path d="M-20 300C200 260 340 320 520 240S860 120 1220 160" stroke="#4F7CFF" stroke-opacity=".5" stroke-width="2"/>
+            <path d="M300 -10C360 120 420 200 700 400M820 -10 640 400M0 120h1200" stroke="#1E2840" stroke-width="6"/>
+            <path d="M560 140h180v90H560zM760 120h90v70h-90zM420 60h100v60H420z" fill="#0D1424" stroke="#1E2840"/>
+          </svg>
+          <div class="map-pin" aria-hidden="true"><i></i></div>
+          <div class="map-card">
+            <!-- TODO(client): real address -->
+            <h3>Sapphire Enterprise</h3>
+            <p>Plot No. XX, GIDC Industrial Estate,<br>Ahmedabad, Gujarat 38XXXX, India</p>
+            <div class="row">
+              <a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=GIDC+Ahmedabad+Gujarat">Directions</a>
+              <button class="btn btn-ghost btn-sm" type="button" data-copy>Copy address</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer data-site-footer></footer>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+  (function () {
+    const { $, $$, esc, I, CONTACT, params, validate, sendRequest, toast } = window.S;
+
+    // Open/closed badge in IST (Mon–Sat 09:30–18:30).
+    const ist = new Date(Date.now() + (330 + new Date().getTimezoneOffset()) * 60000);
+    const mins = ist.getHours() * 60 + ist.getMinutes();
+    const open = ist.getDay() !== 0 && mins >= 570 && mins < 1110;
+    const badge = $("[data-open]");
+    badge.textContent = `${open ? "Open now" : "Closed now"} · Mon–Sat, 9:30 – 18:30 IST`;
+    badge.classList.toggle("is-closed", !open);
+
+    const ways = [
+      [I.phone, "Call sales", CONTACT.phone, "Fastest for urgent orders", CONTACT.phoneHref, ""],
+      [I.chat, "WhatsApp", CONTACT.phone, "Send photos of the part", CONTACT.whatsapp, "whatsapp"],
+      [I.mail, "Email", CONTACT.email, "Replies within a working day", `mailto:${CONTACT.email}`, ""],
+      [I.pin, "Factory", CONTACT.city, "Visits by appointment", "#map", ""],
+    ];
+    $("[data-ways]").innerHTML = ways.map(([ic, label, value, note, href, id]) => `<a class="way" href="${href}"${id ? ` id="${id}"` : ""}${href.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}><span class="ico">${ic}</span><div><small>${label}</small><strong>${esc(value)}</strong></div><em>${note}</em></a>`).join("");
+
+    const topics = ["Quote", "Drawing", "Order status", "Visit", "Other"];
+    let topic = topics.includes(params.get("topic")) ? params.get("topic") : "Quote";
+    const paintTopics = () => {
+      $("[data-topics]").innerHTML = topics.map((t) => `<button type="button" class="chip" role="radio" aria-checked="${t === topic}" aria-pressed="${t === topic}" data-t="${t}">${t}</button>`).join("");
+      $("[data-topic]").value = topic;
+    };
+    paintTopics();
+    $("[data-topics]").addEventListener("click", (e) => { const b = e.target.closest("[data-t]"); if (b) { topic = b.dataset.t; paintTopics(); } });
+
+    $("[data-copy]").addEventListener("click", async () => {
+      try { await navigator.clipboard.writeText("Sapphire Enterprise, Plot No. XX, GIDC Industrial Estate, Ahmedabad, Gujarat 38XXXX, India"); toast(null, "Address copied"); }
+      catch (e) { toast(null, "Couldn’t copy — select the address instead"); }
+    });
+
+    const form = $("[data-form]");
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      if (!validate(form)) return;
+      const btn = $("[data-submit]");
+      btn.disabled = true; btn.textContent = "Sending…";
+      try {
+        const { ref, via } = await sendRequest({ kind: "contact", fields: Object.fromEntries(new FormData(form).entries()) });
+        setTimeout(() => { location.href = `quote-sent.html?ref=${encodeURIComponent(ref)}&via=${via}`; }, via === "email" ? 600 : 0);
+      } catch (err) {
+        btn.disabled = false; btn.textContent = "Send message";
+        toast(null, "Couldn’t send just now — please call or WhatsApp us.");
+      }
+    });
+  })();
+  </script>
+</body>
+</html>

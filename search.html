@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Search parts — Sapphire Enterprise</title>
+  <meta name="description" content="Search 185 panel hardware parts by part number, name, material or finish.">
+  <meta name="theme-color" content="#050913">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="search" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header data-site-header></header>
+
+  <main id="main">
+    <section class="page-hero" style="padding-bottom:40px">
+      <div class="hero-bg"><canvas class="shader" data-shader="flow" data-speed="0.6" aria-hidden="true"></canvas></div>
+      <div class="wrap">
+        <p class="eyebrow">Search</p>
+        <h1 class="h-l" data-heading>Find any part.</h1>
+        <form class="search-big" role="search" action="search.html" data-form>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <label class="sr-only" for="q">Search parts</label>
+          <input id="q" name="q" type="search" placeholder="Try “SEL-16”, “triangle” or “SS 304”" autocomplete="off" data-q>
+          <button class="btn btn-primary btn-sm" type="submit">Search</button>
+        </form>
+        <div class="family-tabs" data-family-chips aria-label="Filter by family"></div>
+      </div>
+    </section>
+
+    <section class="section-tight" style="padding-top:8px">
+      <div class="wrap">
+        <p class="muted" aria-live="polite" data-summary style="margin-bottom:18px"></p>
+        <div class="results" data-results></div>
+      </div>
+    </section>
+  </main>
+
+  <footer data-site-footer></footer>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+  (function () {
+    const { $, esc, params, search, families, familyBySlug, highlight, products, updateCount } = window.S;
+    const input = $("[data-q]");
+    let q = params.get("q") || "", fam = params.get("family") || "";
+    input.value = q;
+
+    function render() {
+      const all = q ? search(q) : [];
+      const list = fam ? all.filter((p) => p.family === fam) : all;
+      document.title = q ? `“${q}” — Search — Sapphire Enterprise` : "Search parts — Sapphire Enterprise";
+      $("[data-heading]").innerHTML = q ? `${all.length} result${all.length === 1 ? "" : "s"} for “<span class="grad">${esc(q)}</span>”` : "Find any part.";
+      const counts = {};
+      all.forEach((p) => (counts[p.family] = (counts[p.family] || 0) + 1));
+      $("[data-family-chips]").innerHTML = !q ? "" : `<button type="button" class="chip${fam ? "" : " is-active"}" data-fam="">All <span class="count">${all.length}</span></button>` +
+        families.filter((f) => counts[f.slug]).map((f) => `<button type="button" class="chip${fam === f.slug ? " is-active" : ""}" data-fam="${f.slug}">${esc(f.name)} <span class="count">${counts[f.slug]}</span></button>`).join("");
+      $("[data-summary]").textContent = q ? (fam ? `Showing ${list.length} in ${familyBySlug.get(fam).name}` : "") : `Search across all ${products.length} part numbers. Tip: press ⌘K or / anywhere on the site.`;
+      if (!q) { $("[data-results]").innerHTML = suggestions(); return; }
+      $("[data-results]").innerHTML = list.length
+        ? `<div class="result-row head"><span></span><span>Part no.</span><span>Name</span><span>Material</span><span>Finish</span><span></span></div>` +
+          list.map((p) => `<div class="result-row">
+            <img src="${esc(p.img)}" alt="" loading="lazy">
+            <span class="pn">${highlight(p.part, q)}</span>
+            <span class="nm"><a href="product.html?id=${encodeURIComponent(p.id)}">${highlight(p.name, q)}</a></span>
+            <span class="mt">${highlight(p.material || "—", q)}</span>
+            <span class="fm">${highlight(p.finish || "—", q)}</span>
+            <button class="add-btn" type="button" data-add="${p.id}"></button>
+          </div>`).join("")
+        : `<div class="empty"><p style="color:var(--text);font-size:18px">No parts match “${esc(q)}”.</p><p>Check the part number, try a broader word like “lock” or “hinge” — or send us a drawing and we’ll make it.</p><a class="btn btn-primary btn-sm" href="made-to-drawing.html">Upload a drawing</a></div>`;
+      updateCount(false);
+    }
+    function suggestions() {
+      const tries = ["triangle", "SS 304", "hinge", "M8", "chrome", "SEB", "polyamide", "three point"];
+      return `<div class="empty"><p>Popular searches</p><div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center">${tries.map((t) => `<a class="chip" href="search.html?q=${encodeURIComponent(t)}">${esc(t)}</a>`).join("")}</div></div>`;
+    }
+    function sync() {
+      const u = new URL(location.href);
+      q ? u.searchParams.set("q", q) : u.searchParams.delete("q");
+      fam ? u.searchParams.set("family", fam) : u.searchParams.delete("family");
+      history.replaceState(null, "", u);
+    }
+    let t;
+    input.addEventListener("input", () => { clearTimeout(t); t = setTimeout(() => { q = input.value.trim(); fam = ""; sync(); render(); }, 160); });
+    $("[data-form]").addEventListener("submit", (e) => { e.preventDefault(); q = input.value.trim(); sync(); render(); });
+    $("[data-family-chips]").addEventListener("click", (e) => { const b = e.target.closest("[data-fam]"); if (b) { fam = b.dataset.fam; sync(); render(); } });
+    render();
+    if (!q) input.focus();
+  })();
+  </script>
+</body>
+</html>

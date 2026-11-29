@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Made to drawing — Sapphire Enterprise</title>
+  <meta name="description" content="Custom bushes, studs, nozzles, rivets and inserts turned to your drawing in MS, SS 303, brass, aluminium and Teflon.">
+  <meta name="theme-color" content="#050913">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="drawing" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header data-site-header></header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="hero-bg"><canvas class="shader" data-shader="flow" aria-hidden="true"></canvas></div>
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow reveal">Made to drawing</p>
+          <h1 class="h-l reveal" style="--d:.06s">Your drawing.<br><span class="grad">Our machines.</span></h1>
+          <p class="lede reveal" style="--d:.12s">Bushes, studs, nozzles, rivets and custom inserts turned in mild steel, SS 303, brass, aluminium and Teflon — from 100 pieces to full production runs.</p>
+          <div class="hero-stats reveal" style="--d:.18s">
+            <div><strong>5</strong><span>materials turned</span></div>
+            <div><strong>±0.05</strong><span>mm typical tolerance</span></div>
+            <div><strong>48h</strong><span>drawing review</span></div>
+          </div>
+        </div>
+        <form class="upload-card reveal" style="--d:.2s" novalidate data-form id="upload">
+          <h2>Get a quote on a drawing</h2>
+          <div class="dropzone" style="margin-top:0" tabindex="0" role="button" aria-label="Choose drawing files" data-drop>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4M7 9l5-5 5 5"/><path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>
+            <div><b>Drop files or browse</b><small>PDF · DWG · DXF · STEP · JPG — up to 25 MB</small></div>
+            <input type="file" multiple accept=".pdf,.dwg,.dxf,.step,.stp,.jpg,.jpeg,.png" hidden>
+          </div>
+          <ul class="file-list" data-files></ul>
+          <div class="form" style="margin-top:16px">
+            <div class="field"><label for="d-material">Material</label>
+              <select class="select input" id="d-material" name="material" style="border-radius:12px"><option>Not sure — advise me</option><option>MS free cutting</option><option>SS 303</option><option>Brass</option><option>Aluminium</option><option>Teflon</option></select></div>
+            <div class="field"><label for="d-qty">Quantity</label><input class="input" id="d-qty" name="quantity" type="number" min="1" placeholder="e.g. 2000" inputmode="numeric"></div>
+            <div class="field"><label for="d-name">Name <i>*</i></label><input class="input" id="d-name" name="name" required autocomplete="name"><span class="err"></span></div>
+            <div class="field"><label for="d-email">Email <i>*</i></label><input class="input" id="d-email" name="email" type="email" required autocomplete="email"><span class="err"></span></div>
+            <div class="field full"><label for="d-notes">Notes</label><textarea class="textarea" id="d-notes" name="message" style="min-height:80px" placeholder="Thread, finish, tolerances that matter most…"></textarea></div>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit" style="margin-top:16px" data-submit>Send for review</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head"><h2 class="h-m">What we make in-house</h2><p class="muted">Every part is checked against your drawing before dispatch.</p></div>
+        <div class="cap-grid">
+          <div class="cap reveal"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></span><h3>CNC &amp; auto turning</h3><p>Bushes, studs, nozzles, rivets, gear and clinch nuts to your drawing.</p><div class="chips"><span>MS free cutting</span><span>SS 303</span><span>Brass</span><span>Aluminium</span><span>Teflon</span></div></div>
+          <div class="cap reveal" style="--d:.06s"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16M6 20V9l6-5 6 5v11"/><path d="M10 20v-6h4v6"/></svg></span><h3>Zinc die-casting</h3><p>Lock bodies, handles and keys with steel cams and inserts.</p><div class="chips"><span>Zinc alloy</span><span>Steel cam</span></div></div>
+          <div class="cap reveal" style="--d:.12s"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg></span><h3>Moulding</h3><p>Insulators, knobs and polyamide lock bodies.</p><div class="chips"><span>DMC</span><span>Bakelite</span><span>PA6 polyamide</span></div></div>
+          <div class="cap reveal" style="--d:.18s"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11z"/></svg></span><h3>Finishing</h3><p>Plated or coated to match the rest of your panel.</p><div class="chips"><span>Chrome</span><span>Nickel</span><span>Zinc yellow</span><span>Powder coat</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="wrap">
+        <h2 class="h-m" style="margin-bottom:48px">From drawing to dispatch</h2>
+        <ol class="process" style="padding:0;margin:0">
+          <li class="reveal"><h3>Send your drawing</h3><p>Upload a PDF, CAD file or even a photo with dimensions.</p><span class="tag">Day 0</span></li>
+          <li class="reveal" style="--d:.08s"><h3>Review &amp; quote</h3><p>An engineer checks tolerances and material, then quotes.</p><span class="tag">Within 48h</span></li>
+          <li class="reveal" style="--d:.16s"><h3>Sample approval</h3><p>We turn first-off samples for you to approve.</p><span class="tag">~7 days</span></li>
+          <li class="reveal" style="--d:.24s"><h3>Production &amp; dispatch</h3><p>Batch production, inspection and packed dispatch.</p><span class="tag">2–4 weeks</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="wrap">
+        <div class="section-head"><h2 class="h-m">Recently turned</h2><a class="link-arrow" href="products.html?family=turned-parts">All 28 turned parts →</a></div>
+        <div class="rail" data-turned></div>
+      </div>
+    </section>
+  </main>
+
+  <footer data-site-footer></footer>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+  (function () {
+    const { $, byId, card, bindDropzone, validate, sendRequest, toast } = window.S;
+    $("[data-turned]").innerHTML = ["seb-11", "seb-14", "seb-18", "seb-19", "seb-21", "seb-22", "seb-23", "seb-24"].map((id) => byId.get(id)).filter(Boolean).map((p) => card(p)).join("");
+    const files = bindDropzone($("[data-drop]"), $("[data-files]"));
+    const form = $("[data-form]");
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      if (!files.length && !form.message.value.trim()) { toast(null, "Attach a drawing or describe the part in the notes"); return; }
+      if (!validate(form)) return;
+      const btn = $("[data-submit]");
+      btn.disabled = true; btn.textContent = "Sending…";
+      try {
+        const { ref, via } = await sendRequest({ kind: "drawing", fields: Object.fromEntries(new FormData(form).entries()), files });
+        setTimeout(() => { location.href = `quote-sent.html?ref=${encodeURIComponent(ref)}&via=${via}`; }, via === "email" ? 600 : 0);
+      } catch (err) {
+        btn.disabled = false; btn.textContent = "Send for review";
+        toast(null, "Couldn’t send just now — please try again or call us.");
+      }
+    });
+  })();
+  </script>
+</body>
+</html>

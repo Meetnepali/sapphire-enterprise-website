@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sapphire Enterprise — Product catalogue</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@600;700&display=swap">
+  <style>
+    /* Print-first catalogue: light paper layout, one family per section. */
+    :root { --ink: #0D1424; --muted: #5B6785; --line: #DCE2EF; --accent: #2F5BFF; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 12px/1.45 Inter, system-ui, sans-serif; color: var(--ink); background: #EEF1F8; }
+    .bar { position: sticky; top: 0; z-index: 2; display: flex; gap: 12px; align-items: center; justify-content: space-between; padding: 12px 16px; background: #050913; color: #fff; font-size: 14px; }
+    .bar button, .bar a { font: 600 14px Inter, sans-serif; border: 0; border-radius: 999px; padding: 10px 18px; background: var(--accent); color: #fff; cursor: pointer; text-decoration: none; }
+    .bar a { background: transparent; border: 1px solid #2A3654; }
+    .sheet { width: min(210mm, 100%); margin: 16px auto; background: #fff; padding: 14mm 12mm; box-shadow: 0 10px 30px rgba(13,20,36,.12); }
+    .cover { min-height: 260mm; display: flex; flex-direction: column; justify-content: space-between; background: linear-gradient(160deg, #1B2B6B, #050913 70%); color: #fff; }
+    .cover b { font: 700 18px "Space Grotesk"; letter-spacing: .25em; }
+    .cover h1 { font: 700 52px/1 "Space Grotesk"; letter-spacing: -.03em; margin: 0 0 10px; }
+    .cover p { color: #9DB8FF; font: 500 12px "JetBrains Mono"; letter-spacing: .1em; }
+    .cover ol { columns: 2; padding-left: 18px; color: #C9D3EA; font-size: 13px; }
+    h2 { font: 700 26px "Space Grotesk"; margin: 0 0 4px; letter-spacing: -.02em; }
+    .sub { color: var(--muted); margin: 0 0 14px; }
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .item { display: grid; grid-template-columns: 30mm 1fr; gap: 10px; border: 1px solid var(--line); border-radius: 8px; padding: 8px; break-inside: avoid; }
+    .item img { width: 30mm; height: 30mm; object-fit: contain; }
+    .item b { font: 600 11px "JetBrains Mono"; color: var(--accent); }
+    .item h3 { font: 600 13px Inter; margin: 2px 0 4px; }
+    .item dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 1px 8px; font-size: 10.5px; }
+    .item dt { color: var(--muted); }
+    .item dd { margin: 0; }
+    .foot { margin-top: 12px; padding-top: 8px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; color: var(--muted); font-size: 10px; }
+    @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } .sheet { padding: 16px; } .cover { min-height: 70vh; } .cover h1 { font-size: 38px; } }
+    @media print {
+      @page { size: A4; margin: 10mm; }
+      body { background: #fff; }
+      .bar { display: none; }
+      .sheet { width: auto; margin: 0; padding: 0; box-shadow: none; break-after: page; }
+      .cover { padding: 14mm; min-height: 270mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bar"><span id="label">Product catalogue</span><span style="display:flex;gap:8px"><a href="catalogue.html">Back</a><button type="button" onclick="window.print()">Save as PDF</button></span></div>
+  <main id="doc"></main>
+  <script src="js/data.js"></script>
+  <script>
+  (function () {
+    const { families, products } = window.SAPPHIRE_DATA;
+    const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    const slug = new URLSearchParams(location.search).get("family");
+    const fams = slug ? families.filter((f) => f.slug === slug) : families;
+    if (!fams.length) { location.replace("catalogue.html"); return; }
+    const year = new Date().getFullYear();
+    const title = slug ? fams[0].name : "Panel hardware & turned parts";
+    document.title = `Sapphire Enterprise — ${title} catalogue ${year}`;
+    document.getElementById("label").textContent = `${title} · ${slug ? fams[0].count : products.length} parts`;
+    const rows = (p) => [["Material", p.material], ["Size", p.size], ["Height", p.height], ["Cut-out", p.cutout], ["Finish", p.finish], ["Busbar", p.busbar]]
+      .filter(([, v]) => v).map(([k, v]) => `<dt>${k}</dt><dd>${esc(v.replace(/ X /g, " × "))}</dd>`).join("");
+    let html = `<section class="sheet cover"><b>SAPPHIRE</b><div><p>PRODUCT CATALOGUE · ${year}</p><h1>${esc(title)}</h1>
+      ${slug ? "" : `<ol>${families.map((f) => `<li>${esc(f.name)} — ${f.count} parts</li>`).join("")}</ol>`}</div>
+      <p>sales@sapphire-enterprise.in · +91 00000 00000 · GIDC, Ahmedabad, Gujarat</p></section>`;
+    fams.forEach((f) => {
+      const items = products.filter((p) => p.family === f.slug);
+      html += `<section class="sheet"><h2>${esc(f.name)}</h2><p class="sub">${f.count} parts · ${esc(f.blurb)}</p><div class="grid">${items.map((p) => `
+        <div class="item"><img src="${esc(p.img)}" alt=""><div><b>${esc(p.part)}</b><h3>${esc(p.name)}</h3><dl>${rows(p)}</dl></div></div>`).join("")}</div>
+        <div class="foot"><span>Sapphire Enterprise · ${esc(f.name)}</span><span>Specifications subject to change. Ask for drawings with your quote.</span></div></section>`;
+    });
+    document.getElementById("doc").innerHTML = html;
+    // Wait for images so the PDF isn't missing pictures.
+    const imgs = Array.from(document.images);
+    Promise.all(imgs.map((im) => im.complete ? 0 : new Promise((r) => { im.onload = im.onerror = r; }))).then(() => document.body.dataset.ready = "true");
+  })();
+  </script>
+</body>
+</html>

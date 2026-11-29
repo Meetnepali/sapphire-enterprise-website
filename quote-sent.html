@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Request sent — Sapphire Enterprise</title>
+  <meta name="description" content="Your request has been received.">
+  <meta name="theme-color" content="#050913">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="quote" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header data-site-header></header>
+
+  <main id="main" class="success">
+    <div class="hero-bg"><canvas class="shader" data-shader="beam" data-cx="0.5" data-cy="0.62" aria-hidden="true"></canvas></div>
+    <div data-hexes aria-hidden="true"></div>
+    <div class="wrap" style="position:relative;z-index:1">
+      <div class="check-ring"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></div>
+      <p class="eyebrow" data-ref style="justify-content:center"></p>
+      <h1 class="h-l" style="margin:16px auto 18px;max-width:16ch" data-title>Your quote request is in.</h1>
+      <p class="lede" style="margin:0 auto" data-lede></p>
+      <ol class="steps" style="justify-content:center" data-steps><li class="is-done"><b>1</b> Review parts</li><li class="is-done"><b>2</b> Your details</li><li class="is-current"><b>3</b> Sent</li></ol>
+
+      <div class="success-cards">
+        <div class="panel" data-asked>
+          <div style="display:flex;justify-content:space-between;align-items:baseline"><h2 class="h-s">What you asked for</h2><span class="mono muted" data-total></span></div>
+          <div data-lines style="margin-top:8px"></div>
+        </div>
+        <div class="panel">
+          <h2 class="h-s">What happens next</h2>
+          <ol class="timeline">
+            <li class="is-done"><i>✓</i><div>Received<small>Just now</small></div></li>
+            <li><i>2</i><div data-next2>Engineer reviews your parts<small>Within 4 working hours</small></div></li>
+            <li><i>3</i><div data-next3>Quote &amp; lead time in your inbox<small>Within 1 working day</small></div></li>
+          </ol>
+        </div>
+      </div>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="products.html">Back to catalogue</a>
+        <button class="btn btn-ghost" type="button" onclick="window.print()">Print summary</button>
+      </div>
+    </div>
+  </main>
+
+  <footer data-site-footer></footer>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+  (function () {
+    const { $, esc, params, byId, fmt, CONTACT } = window.S;
+    let rec = null;
+    try { rec = JSON.parse(sessionStorage.getItem("sapphire.lastRequest")); } catch (e) {}
+    const ref = params.get("ref") || (rec && rec.ref) || "";
+    const via = params.get("via");
+    $("[data-ref]").textContent = ref ? `REQUEST · ${ref}` : "REQUEST RECEIVED";
+    const email = rec && rec.fields && rec.fields.email;
+    const kind = rec ? rec.kind : "quote";
+    $("[data-title]").textContent = kind === "drawing" ? "Your drawing is with us." : kind === "contact" ? "Message received." : "Your quote request is in.";
+    $("[data-lede]").textContent = via === "email"
+      ? `Your email app has opened with the request filled in — press send there to reach ${CONTACT.email}. Quote reference ${ref} in any follow-up.`
+      : `${email ? `A copy is on its way to ${email}. ` : ""}An engineer will reply with pricing and lead time within one working day.`;
+
+    if (kind !== "quote") $("[data-steps]").remove();
+    if (kind === "contact") {
+      $("[data-next2]").innerHTML = "Routed to the right person<small>Within a few working hours</small>";
+      $("[data-next3]").innerHTML = "Reply by email or phone<small>Within 1 working day</small>";
+    }
+    if (kind === "drawing") $("[data-next2]").innerHTML = "Engineer reviews your drawing<small>Within 48 hours</small>";
+    const items = (rec && rec.items) || [];
+    const files = (rec && rec.files) || [];
+    if (!items.length && !files.length) { $("[data-asked]").innerHTML = `<h2 class="h-s">What you asked for</h2><p class="muted" style="margin-top:12px">${esc((rec && rec.fields && rec.fields.message) || "Your message has been passed to the sales team.")}</p>`; }
+    else {
+      $("[data-total]").textContent = items.length ? `${fmt(items.reduce((s, i) => s + i.qty, 0))} pcs` : "";
+      $("[data-lines]").innerHTML = items.map((i) => { const p = byId.get(i.id); return p ? `<div class="line-item"><b>${esc(p.part)}</b>${esc(p.name)}<span>${fmt(i.qty)} pcs</span></div>` : ""; }).join("") +
+        files.map((f) => `<div class="line-item"><b>FILE</b>${esc(f)}<span>attached</span></div>`).join("");
+    }
+    if (!window.S.reduceMotion) $("[data-hexes]").innerHTML = Array.from({ length: 10 }, (_, i) => `<span class="hex" style="left:${8 + i * 9}%;bottom:0;animation-delay:${-i * 0.9}s;transform:scale(${0.6 + (i % 3) * 0.3})"></span>`).join("");
+  })();
+  </script>
+</body>
+</html>

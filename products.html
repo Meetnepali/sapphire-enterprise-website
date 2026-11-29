@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Products — Sapphire Enterprise</title>
+  <meta name="description" content="Browse 185 panel hardware parts across 9 families: panel locks, hinges, three point locks, keys, knobs, busbar supports, sleeves and turned parts.">
+  <meta name="theme-color" content="#050913">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="products" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header data-site-header></header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="hero-bg"><canvas class="shader" data-shader="flow" data-speed="0.7" aria-hidden="true"></canvas></div>
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb" data-crumbs></nav>
+        <h1 class="h-l" data-title>Every part.<br>Every spec.</h1>
+        <p class="lede" data-lede>185 part numbers across 9 families — with every size, material, cut-out and finish listed. Add what you need to a quote list and we reply within a working day.</p>
+        <div class="family-tabs" data-tabs role="navigation" aria-label="Product families"></div>
+      </div>
+    </section>
+
+    <!-- All families (bento) -->
+    <section class="section-tight" data-view="index" hidden>
+      <div class="wrap">
+        <div class="section-head"><h2 class="h-s"><span data-family-count>9</span> families</h2><a class="link-arrow" href="search.html">Search by part number →</a></div>
+        <div class="bento" data-bento></div>
+      </div>
+    </section>
+
+    <!-- One family (category listing) -->
+    <section class="section-tight" data-view="category" hidden>
+      <div class="wrap catalog">
+        <aside class="filters" aria-label="Filters" data-filters></aside>
+        <div>
+          <div class="toolbar">
+            <div class="toolbar-left">
+              <button class="btn btn-ghost btn-sm filter-open" type="button" data-filter-open><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg> Filters <span class="quote-count" data-active-count data-empty="true">0</span></button>
+              <p class="muted" aria-live="polite" data-result-count></p>
+            </div>
+            <label><span class="sr-only">Sort by</span>
+              <select class="select" data-sort>
+                <option value="part">Sort: Part number</option>
+                <option value="name">Sort: Name A–Z</option>
+              </select>
+            </label>
+          </div>
+          <div class="grid-cards" data-grid></div>
+          <div style="text-align:center;margin-top:32px"><button class="btn btn-ghost" type="button" data-more hidden>Load more</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="band reveal">
+          <canvas class="shader" data-shader="beam" data-cx="0.82" aria-hidden="true"></canvas>
+          <div class="band-row">
+            <div><p class="eyebrow">Made to drawing</p><h2 class="h-m" style="margin-top:14px">Can’t find your part?<br>Send us the drawing.</h2></div>
+            <div class="hero-ctas"><a class="btn btn-primary" href="made-to-drawing.html">Upload a drawing</a><a class="btn btn-ghost" href="contact.html">Talk to sales</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Compare dock + sheet, filter sheet (mobile) -->
+  <div class="compare-dock" data-dock aria-live="polite">
+    <div class="compare-thumbs" data-dock-thumbs></div>
+    <span data-dock-label style="font-size:14px"></span>
+    <button class="btn btn-ghost btn-sm" type="button" data-dock-clear>Clear</button>
+    <button class="btn btn-primary btn-sm" type="button" data-dock-open>Compare</button>
+  </div>
+  <div class="sheet-backdrop" data-backdrop></div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-label="Filters" data-sheet="filters">
+    <div class="sheet-handle"></div>
+    <div class="sheet-head"><h2 class="h-s">Filters</h2><button class="icon-btn" style="display:grid" type="button" data-sheet-close aria-label="Close filters"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <div data-filters-mobile style="display:grid;gap:26px"></div>
+    <div class="sheet-foot"><button class="btn btn-ghost" type="button" data-clear-filters>Clear all</button><button class="btn btn-primary" style="flex:1" type="button" data-sheet-close data-show-results>Show results</button></div>
+  </div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-label="Compare parts" data-sheet="compare">
+    <div class="sheet-handle"></div>
+    <div class="wrap" style="padding:0">
+      <div class="sheet-head"><h2 class="h-s">Compare parts</h2><button class="icon-btn" style="display:grid" type="button" data-sheet-close aria-label="Close compare"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+      <div class="compare-table-wrap" data-compare-table></div>
+    </div>
+  </div>
+
+  <footer data-site-footer></footer>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages/products.js"></script>
+</body>
+</html>

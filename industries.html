@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Industries — Sapphire Enterprise</title>
+  <meta name="description" content="Panel hardware for electrical control panels, railways, telecom, CNC machinery, generators, marine, automobiles and industrial hardware.">
+  <meta name="theme-color" content="#050913">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="industries" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header data-site-header></header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="hero-bg"><canvas class="shader" data-shader="beam" data-cx="0.72" data-cy="0.45" aria-hidden="true"></canvas></div>
+      <div class="wrap">
+        <p class="eyebrow reveal">Industries</p>
+        <h1 class="h-l reveal" style="--d:.06s;max-width:16ch">Inside the panels that keep things running.</h1>
+        <div class="scene" style="margin-top:48px">
+          <div class="reveal" style="--d:.12s">
+            <p class="lede" style="margin-bottom:24px">Tap a hotspot on the panel door to see which part sits there — then jump straight to its spec.</p>
+            <div class="industry-chips" data-chips></div>
+          </div>
+          <div class="door reveal" style="--d:.18s" data-door>
+            <div class="door-vent" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2 class="h-m" style="margin-bottom:40px">Where our parts go</h2>
+        <div class="ind-grid" data-grid></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="wrap">
+        <div class="band reveal">
+          <canvas class="shader" data-shader="flow" aria-hidden="true"></canvas>
+          <div class="band-row">
+            <h2 class="h-m">Building panels for a new sector?<br>We’ll match the hardware.</h2>
+            <div class="hero-ctas"><a class="btn btn-primary" href="contact.html">Talk to an engineer</a><a class="btn btn-ghost" href="catalogue.html">Get the catalogue</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer data-site-footer></footer>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+  (function () {
+    const { $, $$, esc, byId, I } = window.S;
+    const industries = [
+      ["Electrical control panels", "Panel locks, hinges, busbar supports, sleeves", I.bolt, "panel-locks"],
+      ["Railways", "Three point locks, SS hinges, insulators", I.train, "three-point-locks"],
+      ["Telecom", "Keyed locks, cam locks, grommets", I.signal, "panel-keys"],
+      ["CNC machinery", "Turned bushes, studs, knobs", I.cnc, "turned-parts"],
+      ["Generators", "Busbar supports, sleeves, swing handles", I.gen, "busbar-supports"],
+      ["Marine", "SS 316 locks and hinges", I.anchor, "panel-hinges"],
+      ["Automobiles", "Precision turned parts, rivets", I.car, "turned-parts"],
+      ["Industrial hardware", "Knobs, handles, eye bolts", I.wrench, "panel-knobs"],
+    ];
+    $("[data-chips]").innerHTML = industries.map(([n, , , f]) => `<a class="chip" href="products.html?family=${f}">${esc(n)}</a>`).join("");
+    $("[data-grid]").innerHTML = industries.map(([n, d, ic, f], i) => `<a class="ind reveal" style="--d:${(i % 4) * 0.06}s" href="products.html?family=${f}"><span class="ico">${ic}</span><h3>${esc(n)}</h3><p>${esc(d)}</p></a>`).join("");
+
+    // Hotspots on the door: [part id, x%, y%, card x%, card y%]
+    const spots = [["sel-16", 80, 42, 34, 30], ["seh-11", 12, 22, 16, 6], ["seh-12", 12, 72, 16, 52], ["sei-12", 50, 30, 40, 40]];
+    const door = $("[data-door]");
+    door.insertAdjacentHTML("beforeend", spots.map(([id, x, y, cx, cy], i) => {
+      const p = byId.get(id);
+      return `<button type="button" class="hotspot" style="left:${x}%;top:${y}%" aria-expanded="false" aria-controls="hs-${i}" aria-label="${esc(p.part)} ${esc(p.name)}" data-hs="${i}"></button>
+        <a class="hotspot-card" id="hs-${i}" style="left:${cx}%;top:${cy}%" href="product.html?id=${id}"><img src="${esc(p.img)}" alt=""><div><b>${esc(p.part)}</b><p>${esc(p.name)}</p></div></a>`;
+    }).join(""));
+    const setOpen = (i) => {
+      $$(".hotspot", door).forEach((h) => h.setAttribute("aria-expanded", +h.dataset.hs === i));
+      $$(".hotspot-card", door).forEach((c, k) => c.classList.toggle("is-open", k === i));
+    };
+    door.addEventListener("click", (e) => { const h = e.target.closest("[data-hs]"); if (h) setOpen(h.getAttribute("aria-expanded") === "true" ? -1 : +h.dataset.hs); });
+    if (matchMedia("(hover: hover)").matches) $$(".hotspot", door).forEach((h) => h.addEventListener("pointerenter", () => setOpen(+h.dataset.hs)));
+    setOpen(0);
+  })();
+  </script>
+</body>
+</html>

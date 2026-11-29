@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Catalogue — Sapphire Enterprise</title>
+  <meta name="description" content="Download the full Sapphire Enterprise catalogue: 185 parts across 9 families as a printable PDF, or one spec sheet per family.">
+  <meta name="theme-color" content="#050913">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="catalogue" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header data-site-header></header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="hero-bg"><canvas class="shader" data-shader="beam" data-cx="0.75" data-cy="0.5" aria-hidden="true"></canvas></div>
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow reveal" data-edition>Catalogue</p>
+          <h1 class="h-l reveal" style="--d:.06s">The whole range,<br><span class="grad">offline.</span></h1>
+          <p class="lede reveal" style="--d:.12s;margin-bottom:28px">185 parts across 9 families with every size, material, cut-out and finish — one PDF you can send to purchasing.</p>
+          <a class="btn btn-primary reveal" style="--d:.18s" href="catalogue-print.html" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg> Download full catalogue (PDF)</a>
+          <p class="muted reveal" style="--d:.2s;font-size:13.5px;margin-top:14px">No sign-up needed. Opens a print-ready page — choose “Save as PDF”.</p>
+        </div>
+        <div class="covers reveal" style="--d:.2s" aria-hidden="true" data-covers></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head"><h2 class="h-m">What’s inside</h2><p class="muted">Or grab just the family you need — each one is its own spec sheet.</p></div>
+        <ol class="toc" data-toc></ol>
+      </div>
+    </section>
+  </main>
+
+  <footer data-site-footer></footer>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+  (function () {
+    const { $, esc, families, familyBySlug } = window.S;
+    $("[data-edition]").textContent = `Catalogue · ${new Date().getFullYear()} edition`;
+    const cover = (title, slug) => `<div class="cover"><b>SAPPHIRE</b><img src="${esc(familyBySlug.get(slug).cover)}" alt=""><div><h3>${title}</h3><small>PRODUCT CATALOGUE · ${new Date().getFullYear()}</small></div></div>`;
+    $("[data-covers]").innerHTML = cover("Three Point Locks", "three-point-locks") + cover("Panel Hinges", "panel-hinges") + cover("Panel hardware &amp; turned parts", "panel-locks");
+    let page = 3;
+    $("[data-toc]").innerHTML = families.map((f) => {
+      const start = page; page += Math.ceil(f.count / 6) + 1;
+      return `<li class="reveal"><span class="p">p.${String(start).padStart(2, "0")}</span><h3>${esc(f.name)}</h3><span class="n">${f.count} parts</span>
+        <a class="btn btn-ghost btn-sm" href="catalogue-print.html?family=${f.slug}" target="_blank" rel="noopener">Spec sheet</a></li>`;
+    }).join("");
+  })();
+  </script>
+</body>
+</html>
