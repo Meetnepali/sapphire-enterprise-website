@@ -299,7 +299,7 @@
         <nav aria-label="Legal"><a href="contact.html">Privacy</a><a href="contact.html">Terms</a><a href="#top">Back to top ↑</a></nav>
       </div>
     </div>
-    <div class="wordmark" aria-hidden="true">SAPPHIRE</div>`;
+    `;
   }
 
   /* ---------- ⌘K command palette ---------- */

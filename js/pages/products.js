@@ -22,9 +22,9 @@
         <div class="tile-text"><span class="tile-count">${String(i + 1).padStart(2, "0")} · ${f.count} PARTS</span><h3>${esc(f.name)}</h3><p>${esc(f.blurb)}</p></div>
         <div class="tile-img"><img src="${esc(f.cover)}" alt="" loading="lazy"></div>
       </a>`);
-    tiles.push(`<a class="tile wide reveal" href="made-to-drawing.html" style="background:linear-gradient(140deg,#2F5BFF,#10206A)">
-        <div class="tile-text" style="max-width:70%"><span class="tile-count" style="color:#fff">CUSTOM</span><h3>Made to your drawing</h3><p style="color:#D6E0FF">Turned, cast or moulded — send a PDF, DWG or STEP.</p></div>
-        <span class="btn btn-ghost btn-sm" style="align-self:flex-start;position:relative">Upload drawing →</span>
+    tiles.push(`<a class="tile wide tile-cta reveal" href="made-to-drawing.html">
+        <div class="tile-text"><span class="tile-count">CUSTOM</span><h3>Made to your drawing</h3><p>Turned, cast or moulded — send a PDF, DWG or STEP.</p></div>
+        <span class="btn btn-ghost btn-sm">Upload drawing →</span>
       </a>`);
     $("[data-bento]").innerHTML = tiles.join("");
   }

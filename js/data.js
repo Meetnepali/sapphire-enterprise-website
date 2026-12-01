@@ -2448,7 +2448,7 @@ window.SAPPHIRE_DATA = {
   {
    "id": "seoeb-1",
    "part": "SEOEB-1",
-   "name": "Eye Bolts (no real specs on site; detail table is a copy of Busbar Sleeves)",
+   "name": "Eye Bolts",
    "family": "eye-bolts-grommets",
    "material": "",
    "size": "",
@@ -2461,7 +2461,7 @@ window.SAPPHIRE_DATA = {
   {
    "id": "seorg-1",
    "part": "SEORG-1",
-   "name": "Rubber Grommet (no real specs on site; detail table is a copy of Busbar Sleeves)",
+   "name": "Rubber Grommet",
    "family": "eye-bolts-grommets",
    "material": "",
    "size": "",

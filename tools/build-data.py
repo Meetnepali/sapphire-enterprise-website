@@ -31,6 +31,8 @@ def clean(v):
              "AL 7035 /": "RAL 7035 /", "Hanndle": "Handle", "Aluminum": "Aluminium", "Squre": "Square"}
     for a, b in fixes.items():
         v = v.replace(a, b)
+    # Drop scraper notes left in the source CSV, e.g. "(no real specs on site; ...)".
+    v = re.sub(r"\s*\(no real specs[^)]*\)", "", v)
     return v
 
 def find_image(row, folder):
