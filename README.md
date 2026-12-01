@@ -41,8 +41,8 @@ python3 -m http.server 8765
 ## Before launch
 
 1. **Forms.** Set `CONTACT.formEndpoint` in `js/app.js` to a form backend that accepts a multipart POST
-   (Formspree, Getform, or your own API). Until then, the quote, drawing and contact forms open the
-   visitor's email app with the request filled in, and drawings must be attached by hand.
+   (Formspree, Getform, or your own API). Until then, the quote, drawing and contact forms open
+   WhatsApp (+91 83479 17271) with the request filled in, and drawings must be attached in that chat.
 2. **Contact details.** Phone is +91 83479 17271. Replace the remaining placeholders in `CONTACT` in `js/app.js`. Also search the pages for
    `Plot No. XX`, `38XXXX`, `20XX`, `XX+`, `Name Surname` and `TODO(client)`.
 3. **Claims to confirm:** ±0.05 mm tolerance, 48h drawing review, quote within a working day,

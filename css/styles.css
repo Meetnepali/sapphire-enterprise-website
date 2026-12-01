@@ -799,3 +799,12 @@ mark { background: rgba(255,181,71,.22); color: #FFD597; border-radius: 3px; pad
   .about-points { gap: 20px; }
   .about-points b { font-size: 24px; }
 }
+
+/* Footer contact */
+.footer-contact { gap: 12px !important; }
+.footer-phone { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-display); font-size: 20px; font-weight: 600; color: #fff; }
+.footer-phone svg, .footer-city svg { width: 18px; height: 18px; color: var(--accent-light); flex: none; }
+.footer-reach { display: flex; gap: 8px; }
+.footer-reach a { padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; font-size: 13px; color: var(--nav); transition: .2s; }
+.footer-reach a:hover { color: #fff; border-color: var(--accent); background: rgba(47, 91, 255, .12); }
+.footer-city { display: inline-flex; align-items: center; gap: 10px; }

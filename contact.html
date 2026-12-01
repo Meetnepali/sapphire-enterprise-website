@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Contact — Sapphire Enterprise</title>
-  <meta name="description" content="Call, WhatsApp or email Sapphire Enterprise sales, or visit the factory in Ahmedabad.">
+  <meta name="description" content="Call or WhatsApp Sapphire Enterprise sales on +91 83479 17271, or visit us in Vadodara.">
   <meta name="theme-color" content="#050913">
   <link rel="icon" href="img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -59,9 +59,10 @@
           <div class="map-card">
             <!-- TODO(client): real address -->
             <h3>Sapphire Enterprise</h3>
-            <p>Plot No. XX, GIDC Industrial Estate,<br>Ahmedabad, Gujarat 38XXXX, India</p>
+            <!-- TODO(client): add the full street address and pincode -->
+            <p>Vadodara, Gujarat, India</p>
             <div class="row">
-              <a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=GIDC+Ahmedabad+Gujarat">Directions</a>
+              <a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Vadodara+Gujarat">Directions</a>
               <button class="btn btn-ghost btn-sm" type="button" data-copy>Copy address</button>
             </div>
           </div>
@@ -86,9 +87,8 @@
     badge.classList.toggle("is-closed", !open);
 
     const ways = [
-      [I.phone, "Call sales", CONTACT.phone, "Fastest for urgent orders", CONTACT.phoneHref, ""],
-      [I.chat, "WhatsApp", CONTACT.phone, "Send photos of the part", CONTACT.whatsapp, "whatsapp"],
-      [I.mail, "Email", CONTACT.email, "Replies within a working day", `mailto:${CONTACT.email}`, ""],
+      [I.phone, "Call or WhatsApp", CONTACT.phone, "Same number for both", CONTACT.phoneHref, ""],
+      [I.chat, "WhatsApp chat", "Message us now", "Send photos of the part", CONTACT.whatsapp, "whatsapp"],
       [I.pin, "Factory", CONTACT.city, "Visits by appointment", "#map", ""],
     ];
     $("[data-ways]").innerHTML = ways.map(([ic, label, value, note, href, id]) => `<a class="way" href="${href}"${id ? ` id="${id}"` : ""}${href.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}><span class="ico">${ic}</span><div><small>${label}</small><strong>${esc(value)}</strong></div><em>${note}</em></a>`).join("");
@@ -103,7 +103,7 @@
     $("[data-topics]").addEventListener("click", (e) => { const b = e.target.closest("[data-t]"); if (b) { topic = b.dataset.t; paintTopics(); } });
 
     $("[data-copy]").addEventListener("click", async () => {
-      try { await navigator.clipboard.writeText("Sapphire Enterprise, Plot No. XX, GIDC Industrial Estate, Ahmedabad, Gujarat 38XXXX, India"); toast(null, "Address copied"); }
+      try { await navigator.clipboard.writeText("Sapphire Enterprise, Vadodara, Gujarat, India"); toast(null, "Address copied"); }
       catch (e) { toast(null, "Couldn’t copy — select the address instead"); }
     });
 
@@ -115,7 +115,7 @@
       btn.disabled = true; btn.textContent = "Sending…";
       try {
         const { ref, via } = await sendRequest({ kind: "contact", fields: Object.fromEntries(new FormData(form).entries()) });
-        setTimeout(() => { location.href = `quote-sent.html?ref=${encodeURIComponent(ref)}&via=${via}`; }, via === "email" ? 600 : 0);
+        setTimeout(() => { location.href = `quote-sent.html?ref=${encodeURIComponent(ref)}&via=${via}`; }, via === "whatsapp" ? 600 : 0);
       } catch (err) {
         btn.disabled = false; btn.textContent = "Send message";
         toast(null, "Couldn’t send just now — please call or WhatsApp us.");

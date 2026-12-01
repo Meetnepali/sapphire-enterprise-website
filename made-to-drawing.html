@@ -101,7 +101,7 @@
       btn.disabled = true; btn.textContent = "Sending…";
       try {
         const { ref, via } = await sendRequest({ kind: "drawing", fields: Object.fromEntries(new FormData(form).entries()), files });
-        setTimeout(() => { location.href = `quote-sent.html?ref=${encodeURIComponent(ref)}&via=${via}`; }, via === "email" ? 600 : 0);
+        setTimeout(() => { location.href = `quote-sent.html?ref=${encodeURIComponent(ref)}&via=${via}`; }, via === "whatsapp" ? 600 : 0);
       } catch (err) {
         btn.disabled = false; btn.textContent = "Send for review";
         toast(null, "Couldn’t send just now — please try again or call us.");

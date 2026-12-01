@@ -66,7 +66,7 @@
     try {
       const { ref, via } = await sendRequest({ kind: "quote", fields, items: quote.items, files });
       quote.clear();
-      setTimeout(() => { location.href = `quote-sent.html?ref=${encodeURIComponent(ref)}&via=${via}`; }, via === "email" ? 600 : 0);
+      setTimeout(() => { location.href = `quote-sent.html?ref=${encodeURIComponent(ref)}&via=${via}`; }, via === "whatsapp" ? 600 : 0);
     } catch (err) {
       btn.disabled = false; btn.textContent = "Send quote request";
       toast(null, "Couldn’t send just now — please try again or call us.");

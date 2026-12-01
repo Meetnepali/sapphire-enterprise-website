@@ -15,10 +15,9 @@
     phone: "+91 83479 17271",
     phoneHref: "tel:+918347917271",
     whatsapp: "https://wa.me/918347917271",
-    email: "sales@sapphire-enterprise.in",
-    city: "GIDC, Ahmedabad, Gujarat",
+    city: "Vadodara, Gujarat",
     // Form backend (e.g. a Formspree / Getform / own API URL that accepts multipart POST).
-    // Leave empty to fall back to opening the visitor's email app with the request filled in.
+    // Leave empty to fall back to opening WhatsApp with the request filled in.
     formEndpoint: "",
   };
 
@@ -241,7 +240,7 @@
       <div class="menu-foot">
         <button class="btn btn-ghost btn-block" type="button" data-cmdk-open>${I.search} Search 185 parts</button>
         <a class="btn btn-primary btn-block" href="quote.html">Get a quote</a>
-        <p class="muted" style="text-align:center;font-size:13px;margin-top:6px">${CONTACT.phone} · ${CONTACT.email}</p>
+        <p class="muted" style="text-align:center;font-size:13px;margin-top:6px">Call or WhatsApp ${CONTACT.phone}</p>
       </div>`;
     document.body.appendChild(menu);
 
@@ -275,8 +274,12 @@
       <div class="footer-top">
         <div class="footer-brand">
           <a class="footer-logo" href="index.html" aria-label="Sapphire Enterprise home"><img src="img/logo.png" alt="Sapphire Enterprise" width="600" height="524" loading="lazy"></a>
-          <p>Precision panel hardware — locks, hinges, insulators and turned parts — made to spec in Ahmedabad.</p>
-          <ul><li><a href="mailto:${CONTACT.email}">${CONTACT.email}</a></li><li><a href="${CONTACT.phoneHref}">${CONTACT.phone}</a></li><li><a href="${CONTACT.whatsapp}" target="_blank" rel="noopener">WhatsApp us</a></li><li>${CONTACT.city}</li></ul>
+          <p>Precision panel hardware — locks, hinges, insulators and turned parts — made to spec in Vadodara.</p>
+          <ul class="footer-contact">
+            <li><a class="footer-phone" href="${CONTACT.phoneHref}">${I.phone}${CONTACT.phone}</a></li>
+            <li class="footer-reach"><a href="${CONTACT.phoneHref}">Call</a><a href="${CONTACT.whatsapp}" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li class="footer-city">${I.pin}${CONTACT.city}</li>
+          </ul>
         </div>
         <div class="footer-col"><h4>PRODUCTS</h4><ul>${families.map((f) => `<li><a href="products.html?family=${f.slug}">${esc(f.name)}</a></li>`).join("")}</ul></div>
         <div class="footer-col"><h4>COMPANY</h4><ul>
@@ -533,8 +536,8 @@ gl_FragColor=vec4(col,1.0);}`,
   /**
    * Sends a quote / drawing / contact request.
    * With CONTACT.formEndpoint set, posts multipart form data (files included).
-   * Without it, opens the visitor's email app pre-filled, so no request is ever silently dropped.
-   * Resolves to { ref, via: "web" | "email" } and keeps a copy for the confirmation page.
+   * Without it, opens WhatsApp in a new tab pre-filled, so no request is ever silently dropped.
+   * Resolves to { ref, via: "web" | "whatsapp" } and keeps a copy for the confirmation page.
    */
   async function sendRequest({ kind, fields, items = [], files = [] }) {
     const d = new Date();
@@ -560,12 +563,13 @@ gl_FragColor=vec4(col,1.0);}`,
     }
     const subject = `${{ quote: "Quote request", drawing: "Drawing review", contact: "Website enquiry" }[kind]} ${ref}`;
     const body = [
+      subject,
       ...Object.entries(fields).filter(([, v]) => v).map(([k, v]) => `${k.replace(/_/g, " ")}: ${v}`),
       lines.length ? `\nParts:\n${lines.join("\n")}` : "",
-      files.length ? `\nPlease attach: ${files.map((f) => f.name).join(", ")}` : "",
+      files.length ? `\nI will send these files in this chat: ${files.map((f) => f.name).join(", ")}` : "",
     ].join("\n");
-    location.href = `mailto:${CONTACT.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    return { ref, via: "email" };
+    window.open(`${CONTACT.whatsapp}?text=${encodeURIComponent(body)}`, "_blank", "noopener");
+    return { ref, via: "whatsapp" };
   }
 
   window.S = { sendRequest, DATA, products, families, byId, familyBySlug, CONTACT, I, $, $$, esc, params, fmt, highlight, search, quote, toast, card, metaLine, shortMaterial, splitList, variantOptions, bindDropzone, validate, reduceMotion, updateCount };

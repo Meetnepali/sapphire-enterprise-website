@@ -63,14 +63,14 @@
     const email = rec && rec.fields && rec.fields.email;
     const kind = rec ? rec.kind : "quote";
     $("[data-title]").textContent = kind === "drawing" ? "Your drawing is with us." : kind === "contact" ? "Message received." : "Your quote request is in.";
-    $("[data-lede]").textContent = via === "email"
-      ? `Your email app has opened with the request filled in — press send there to reach ${CONTACT.email}. Quote reference ${ref} in any follow-up.`
+    $("[data-lede]").textContent = via === "whatsapp"
+      ? `WhatsApp has opened with your request filled in — press send there to reach us on ${CONTACT.phone}${rec && rec.files && rec.files.length ? ", then attach your files in the same chat" : ""}. Quote reference ${ref} in any follow-up.`
       : `${email ? `A copy is on its way to ${email}. ` : ""}An engineer will reply with pricing and lead time within one working day.`;
 
     if (kind !== "quote") $("[data-steps]").remove();
     if (kind === "contact") {
       $("[data-next2]").innerHTML = "Routed to the right person<small>Within a few working hours</small>";
-      $("[data-next3]").innerHTML = "Reply by email or phone<small>Within 1 working day</small>";
+      $("[data-next3]").innerHTML = "Reply by phone or WhatsApp<small>Within 1 working day</small>";
     }
     if (kind === "drawing") $("[data-next2]").innerHTML = "Engineer reviews your drawing<small>Within 48 hours</small>";
     const items = (rec && rec.items) || [];
