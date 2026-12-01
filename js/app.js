@@ -12,10 +12,9 @@
   const familyBySlug = new Map(families.map((f) => [f.slug, f]));
 
   const CONTACT = {
-    // Placeholders until the client confirms real details.
-    phone: "+91 00000 00000",
-    phoneHref: "tel:+910000000000",
-    whatsapp: "https://wa.me/910000000000",
+    phone: "+91 83479 17271",
+    phoneHref: "tel:+918347917271",
+    whatsapp: "https://wa.me/918347917271",
     email: "sales@sapphire-enterprise.in",
     city: "GIDC, Ahmedabad, Gujarat",
     // Form backend (e.g. a Formspree / Getform / own API URL that accepts multipart POST).
@@ -56,7 +55,7 @@
     filter: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>',
   };
 
-  const brandMark = '<svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9DB8FF"/><stop offset="1" stop-color="#2F5BFF"/></linearGradient></defs><path d="M12 1.5 21.5 8 18 21H6L2.5 8z" fill="url(#bm)"/><path d="M12 1.5 15 8l-3 13-3-13zM2.5 8h19" stroke="#050913" stroke-opacity=".35" fill="none"/></svg>';
+  const brandMark = '<img class="brand-mark" src="img/logo-mark.png" alt="" width="45" height="32">';
 
   /* ---------- Helpers ---------- */
   const $ = (sel, root = document) => root.querySelector(sel);
@@ -206,10 +205,11 @@
 
   /* ---------- Header / footer ---------- */
   const NAV = [
+    ["Home", "index.html", ["home"]],
     ["Products", "products.html", ["products", "category", "product", "search"]],
     ["Made to drawing", "made-to-drawing.html", ["drawing"]],
     ["Industries", "industries.html", ["industries"]],
-    ["Company", "about.html", ["about"]],
+    ["About us", "about.html", ["about"]],
     ["Contact", "contact.html", ["contact"]],
   ];
   const page = document.body.dataset.page || "";
@@ -237,7 +237,7 @@
     menu.setAttribute("aria-label", "Menu");
     menu.innerHTML = `<div class="menu-top"><a class="brand" href="index.html">${brandMark}SAPPHIRE</a><button class="icon-btn" style="display:grid" type="button" data-menu-close aria-label="Close menu">${I.close}</button></div>
       <nav class="menu-links">${NAV.map(([l, h], i) => `<a href="${h}" style="transition-delay:${0.05 + i * 0.05}s">${l}<span>0${i + 1}</span></a>`).join("")}
-        <a href="catalogue.html" style="transition-delay:.3s">Catalogue<span>06</span></a></nav>
+        <a href="catalogue.html" style="transition-delay:.35s">Catalogue<span>0${NAV.length + 1}</span></a></nav>
       <div class="menu-foot">
         <button class="btn btn-ghost btn-block" type="button" data-cmdk-open>${I.search} Search 185 parts</button>
         <a class="btn btn-primary btn-block" href="quote.html">Get a quote</a>
@@ -274,13 +274,13 @@
     host.innerHTML = `<div class="wrap">
       <div class="footer-top">
         <div class="footer-brand">
-          <a class="brand" href="index.html">${brandMark}SAPPHIRE</a>
+          <a class="footer-logo" href="index.html" aria-label="Sapphire Enterprise home"><img src="img/logo.png" alt="Sapphire Enterprise" width="600" height="524" loading="lazy"></a>
           <p>Precision panel hardware — locks, hinges, insulators and turned parts — made to spec in Ahmedabad.</p>
-          <ul><li><a href="mailto:${CONTACT.email}">${CONTACT.email}</a></li><li><a href="${CONTACT.phoneHref}">${CONTACT.phone}</a></li><li>${CONTACT.city}</li></ul>
+          <ul><li><a href="mailto:${CONTACT.email}">${CONTACT.email}</a></li><li><a href="${CONTACT.phoneHref}">${CONTACT.phone}</a></li><li><a href="${CONTACT.whatsapp}" target="_blank" rel="noopener">WhatsApp us</a></li><li>${CONTACT.city}</li></ul>
         </div>
         <div class="footer-col"><h4>PRODUCTS</h4><ul>${families.map((f) => `<li><a href="products.html?family=${f.slug}">${esc(f.name)}</a></li>`).join("")}</ul></div>
         <div class="footer-col"><h4>COMPANY</h4><ul>
-          <li><a href="about.html">About us</a></li><li><a href="made-to-drawing.html">Made to drawing</a></li>
+          <li><a href="index.html">Home</a></li><li><a href="about.html">About us</a></li><li><a href="made-to-drawing.html">Made to drawing</a></li>
           <li><a href="industries.html">Industries</a></li><li><a href="about.html#quality">Quality</a></li><li><a href="contact.html">Contact</a></li></ul></div>
         <div class="footer-col"><h4>RESOURCES</h4><ul>
           <li><a href="catalogue.html">Catalogue PDF</a></li><li><a href="search.html">Search parts</a></li>

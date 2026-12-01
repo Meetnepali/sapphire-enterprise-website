@@ -775,3 +775,27 @@ mark { background: rgba(255,181,71,.22); color: #FFD597; border-radius: 3px; pad
 @media print {
   .site-header, .site-footer, .toast, .compare-dock, .mobile-buy { display: none !important; }
 }
+
+/* ---------- Brand logo ---------- */
+.brand-mark { width: auto; height: 32px; }
+.footer-logo { display: inline-block; }
+.footer-logo img { width: 190px; height: auto; }
+.about-band { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 56px; align-items: center; padding: 56px; border: 1px solid var(--line); border-radius: 28px; background: radial-gradient(120% 90% at 0% 0%, rgba(47, 91, 255, .16), transparent 60%), var(--surface); }
+.about-band .copy { display: grid; gap: 18px; }
+.about-band .hero-ctas { justify-content: flex-start; }
+.about-logo { display: grid; place-items: center; }
+.about-logo img { width: min(100%, 380px); height: auto; filter: drop-shadow(0 24px 60px rgba(47, 91, 255, .25)); }
+.about-points { list-style: none; padding: 0; margin: 4px 0 6px; display: flex; flex-wrap: wrap; gap: 28px; }
+.about-points li { display: grid; gap: 2px; }
+.about-points b { font-family: var(--font-display); font-size: 28px; color: #fff; }
+.about-points span { color: var(--muted); font-size: 13px; }
+@media (max-width: 960px) {
+  .about-band { grid-template-columns: 1fr; gap: 28px; padding: 36px; }
+  .about-logo img { width: min(70%, 300px); }
+}
+@media (max-width: 720px) {
+  .brand-mark { height: 28px; }
+  .about-band { padding: 26px 20px; border-radius: 22px; }
+  .about-points { gap: 20px; }
+  .about-points b { font-size: 24px; }
+}

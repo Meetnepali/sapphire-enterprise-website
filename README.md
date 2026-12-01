@@ -43,8 +43,8 @@ python3 -m http.server 8765
 1. **Forms.** Set `CONTACT.formEndpoint` in `js/app.js` to a form backend that accepts a multipart POST
    (Formspree, Getform, or your own API). Until then, the quote, drawing and contact forms open the
    visitor's email app with the request filled in, and drawings must be attached by hand.
-2. **Contact details.** Replace the placeholders in `CONTACT` in `js/app.js`. Also search the pages for
-   `+91 00000 00000`, `Plot No. XX`, `38XXXX`, `20XX`, `XX+`, `Name Surname` and `TODO(client)`.
+2. **Contact details.** Phone is +91 83479 17271. Replace the remaining placeholders in `CONTACT` in `js/app.js`. Also search the pages for
+   `Plot No. XX`, `38XXXX`, `20XX`, `XX+`, `Name Surname` and `TODO(client)`.
 3. **Claims to confirm:** ±0.05 mm tolerance, 48h drawing review, quote within a working day,
    ~7 days for samples, 2–4 weeks for production.
 4. **Photos** still carry the Sky Engineering watermark, and part numbers keep the `SE-` prefix. Reshoot

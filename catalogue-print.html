@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sapphire Enterprise — Product catalogue</title>
   <meta name="robots" content="noindex">
-  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@600;700&display=swap">
   <style>
     /* Print-first catalogue: light paper layout, one family per section. */
@@ -61,7 +62,7 @@
       .filter(([, v]) => v).map(([k, v]) => `<dt>${k}</dt><dd>${esc(v.replace(/ X /g, " × "))}</dd>`).join("");
     let html = `<section class="sheet cover"><b>SAPPHIRE</b><div><p>PRODUCT CATALOGUE · ${year}</p><h1>${esc(title)}</h1>
       ${slug ? "" : `<ol>${families.map((f) => `<li>${esc(f.name)} — ${f.count} parts</li>`).join("")}</ol>`}</div>
-      <p>sales@sapphire-enterprise.in · +91 00000 00000 · GIDC, Ahmedabad, Gujarat</p></section>`;
+      <p>sales@sapphire-enterprise.in · +91 83479 17271 · GIDC, Ahmedabad, Gujarat</p></section>`;
     fams.forEach((f) => {
       const items = products.filter((p) => p.family === f.slug);
       html += `<section class="sheet"><h2>${esc(f.name)}</h2><p class="sub">${f.count} parts · ${esc(f.blurb)}</p><div class="grid">${items.map((p) => `
