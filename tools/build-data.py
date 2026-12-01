@@ -11,8 +11,8 @@ IMG = os.path.join(ROOT, "img", "products")
 
 FAMILIES = [
     # slug, name, csv category, folder, blurb
-    ("panel-locks", "Panel Locks", "PanelLocks", "PanelLocks", "Cam, key, triangle and handle locks for enclosure doors."),
     ("panel-hinges", "Panel Hinges", "PanelHinges", "PanelHinges", "Concealed, capsule, lift-off and heavy-duty hinges in MS and SS."),
+    ("panel-locks", "Panel Locks", "PanelLocks", "PanelLocks", "Cam, key, triangle and handle locks for enclosure doors."),
     ("turned-parts", "Turned Parts", "TurningParts", "TurningParts", "Bushes, studs, nozzles and rivets turned to your drawing."),
     ("three-point-locks", "Three Point Locks", "ThreePointLocks", "ThreePointLocks", "Swing handle locks with round and flat rod systems."),
     ("panel-knobs", "Panel Knobs", "PanelKnobs", "PanelKnobs", "Bakelite star, wing and round knobs in male and female threads."),
