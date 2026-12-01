@@ -15,6 +15,7 @@
     phone: "+91 83479 17271",
     phoneHref: "tel:+918347917271",
     whatsapp: "https://wa.me/918347917271",
+    email: "sapphireenterprise30@gmail.com",
     city: "Vadodara, Gujarat",
     // Form backend (e.g. a Formspree / Getform / own API URL that accepts multipart POST).
     // Leave empty to fall back to opening WhatsApp with the request filled in.
@@ -240,7 +241,7 @@
       <div class="menu-foot">
         <button class="btn btn-ghost btn-block" type="button" data-cmdk-open>${I.search} Search 185 parts</button>
         <a class="btn btn-primary btn-block" href="quote.html">Get a quote</a>
-        <p class="muted" style="text-align:center;font-size:13px;margin-top:6px">Call or WhatsApp ${CONTACT.phone}</p>
+        <p class="muted" style="text-align:center;font-size:13px;margin-top:6px">Call or WhatsApp ${CONTACT.phone}<br><a href="mailto:${CONTACT.email}">${CONTACT.email}</a></p>
       </div>`;
     document.body.appendChild(menu);
 
@@ -278,6 +279,7 @@
           <ul class="footer-contact">
             <li><a class="footer-phone" href="${CONTACT.phoneHref}">${I.phone}${CONTACT.phone}</a></li>
             <li class="footer-reach"><a href="${CONTACT.phoneHref}">Call</a><a href="${CONTACT.whatsapp}" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li class="footer-city"><a href="mailto:${CONTACT.email}">${I.mail}${CONTACT.email}</a></li>
             <li class="footer-city">${I.pin}${CONTACT.city}</li>
           </ul>
         </div>

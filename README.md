@@ -37,14 +37,18 @@ python3 -m http.server 8765
 - `js/data.js`: **generated** from the catalogue CSV (185 parts, 9 families). Don't edit it by hand.
   To regenerate it, run `python3 website/tools/build-data.py` from the `Sapphire Enterprise Work` folder.
 - `img/products/`: product photos.
+- `img/products/variants/<PART>/<size>.jpg`: optional photo per size, e.g. `variants/SEL-11/35mm.jpg`.
+  The file name must match the size shown on the product page (`35mm`, `40mm Length`, …; case and spaces don't matter).
+  Re-run `build-data.py` after adding photos; the product page then swaps to that photo when the size is picked.
 
 ## Before launch
 
 1. **Forms.** Set `CONTACT.formEndpoint` in `js/app.js` to a form backend that accepts a multipart POST
    (Formspree, Getform, or your own API). Until then, the quote, drawing and contact forms open
    WhatsApp (+91 83479 17271) with the request filled in, and drawings must be attached in that chat.
-2. **Contact details.** Phone is +91 83479 17271. Replace the remaining placeholders in `CONTACT` in `js/app.js`. Also search the pages for
-   `Plot No. XX`, `38XXXX`, `20XX`, `XX+`, `Name Surname` and `TODO(client)`.
+2. **Contact details** live in `CONTACT` in `js/app.js`: phone/WhatsApp +91 83479 17271,
+   sapphireenterprise30@gmail.com, Vadodara. The full street address and pincode are still to come
+   (search `TODO(client)` in `contact.html`).
 3. **Claims to confirm:** ±0.05 mm tolerance, 48h drawing review, quote within a working day,
    ~7 days for samples, 2–4 weeks for production.
 4. **Photos** still carry the Sky Engineering watermark, and part numbers keep the `SE-` prefix. Reshoot

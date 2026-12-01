@@ -51,7 +51,32 @@ def find_image(row, folder):
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
+VARIANTS = os.path.join(IMG, "variants")
+PHOTO = re.compile(r"\.(jpe?g|png|webp)$", re.I)
+
+
+def extra_photos(part, folder, all_parts):
+    """Other angles in the same folder, e.g. SEH-12-1.jpg, SEH-11-SS.jpg (skipping ones that are their own product)."""
+    d = os.path.join(IMG, "Images", folder or "")
+    if not folder or not os.path.isdir(d):
+        return []
+    out = []
+    for f in sorted(os.listdir(d)):
+        stem = PHOTO.sub("", f)
+        if PHOTO.search(f) and stem.upper().startswith(part.upper() + "-") and stem.upper() not in all_parts:
+            out.append(f"img/products/Images/{folder}/{f}")
+    return out
+
+
+def size_photos(part):
+    """Per-size photos: img/products/variants/<PART>/<size>.jpg, e.g. variants/SEL-11/35mm.jpg."""
+    d = os.path.join(VARIANTS, part)
+    if not os.path.isdir(d):
+        return {}
+    return {slug(PHOTO.sub("", f)): f"img/products/variants/{part}/{f}" for f in sorted(os.listdir(d)) if PHOTO.search(f)}
+
 rows = list(csv.DictReader(open(CSV, encoding="utf-8-sig")))
+ALL_PARTS = {clean(r["PartNo"]).upper() for r in rows}
 families, products = [], []
 for fslug, fname, cat, folder, blurb in FAMILIES:
     cats = cat if isinstance(cat, tuple) else (cat,)
@@ -76,6 +101,8 @@ for fslug, fname, cat, folder, blurb in FAMILIES:
             "finish": clean(r["Finish"]),
             "busbar": clean(r["Busbar Sizes"]),
             "img": img,
+            "gallery": extra_photos(part, folder, ALL_PARTS),
+            "sizeImgs": size_photos(part),
         })
     cover = next((p["img"] for p in products if p["family"] == fslug and p["img"]), None)
     families.append({"slug": fslug, "name": fname, "blurb": blurb, "count": len(items), "cover": cover})
@@ -92,3 +119,4 @@ with open(out, "w", encoding="utf-8") as fh:
     fh.write(";\n")
 print(f"{len(products)} products, {len(families)} families -> {out}")
 print("no image:", [p["part"] for p in products if not p["img"]])
+print("extra photos:", sum(len(p["gallery"]) for p in products), "| per-size photos:", sum(len(p["sizeImgs"]) for p in products))

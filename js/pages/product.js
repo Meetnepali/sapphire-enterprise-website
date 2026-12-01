@@ -20,7 +20,10 @@
   const base = p.id.replace(/-(\d|ss)$/i, "").replace(/-\d$/, "");
   const views = [p, ...products.filter((x) => x !== p && x.family === p.family && x.img !== p.img && (x.id.startsWith(base + "-") || x.id === base))].slice(0, 5);
   const main = $("[data-main]");
-  const show = (v) => { main.src = v.img; main.alt = `${v.part} ${v.name}`; };
+  const show = (v, img = v.img, label = "") => {
+    if (main.getAttribute("src") !== img) { main.classList.remove("is-swap"); void main.offsetWidth; main.classList.add("is-swap"); }
+    main.src = img; main.alt = `${v.part} ${v.name}${label ? ` — ${label}` : ""}`;
+  };
   show(p);
   $("[data-thumbs]").innerHTML = views.length > 1 ? views.map((v, i) => `<button type="button" aria-pressed="${i === 0}" data-view="${i}" aria-label="View ${esc(v.part)}"><img src="${esc(v.img)}" alt=""></button>`).join("") : "";
   $("[data-thumbs]").addEventListener("click", (e) => {
@@ -62,7 +65,21 @@
     $("[data-mb-opt]").textContent = optLabel();
   }
   renderOptions();
-  $("[data-options]").addEventListener("click", (e) => { const b = e.target.closest("[data-opt]"); if (b) { chosen = b.dataset.opt; renderOptions(); } });
+  // Selected size drives the photo: a per-size photo when one exists (img/products/variants/<PART>/<size>.jpg),
+  // otherwise the main photo with the chosen size labelled on it.
+  const slug = (x) => String(x).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const badge = $("[data-size-badge]");
+  function showChosen(animate) {
+    if (!v) return;
+    const img = (p.sizeImgs || {})[slug(chosen)];
+    show(p, img || p.img, chosen);
+    $$("[data-view]").forEach((x) => x.setAttribute("aria-pressed", x.dataset.view === "0"));
+    badge.hidden = false;
+    badge.innerHTML = `<small>${esc(v.label)}</small>${esc(chosen)}`;
+    if (animate) { badge.classList.remove("is-pop"); void badge.offsetWidth; badge.classList.add("is-pop"); }
+  }
+  showChosen(false);
+  $("[data-options]").addEventListener("click", (e) => { const b = e.target.closest("[data-opt]"); if (b) { chosen = b.dataset.opt; renderOptions(); showChosen(true); } });
 
   // Quantity + add.
   const qtyInput = $("[data-qty-input]");

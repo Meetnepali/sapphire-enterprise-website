@@ -62,7 +62,7 @@
       .filter(([, v]) => v).map(([k, v]) => `<dt>${k}</dt><dd>${esc(v.replace(/ X /g, " × "))}</dd>`).join("");
     let html = `<section class="sheet cover"><b>SAPPHIRE</b><div><p>PRODUCT CATALOGUE · ${year}</p><h1>${esc(title)}</h1>
       ${slug ? "" : `<ol>${families.map((f) => `<li>${esc(f.name)} — ${f.count} parts</li>`).join("")}</ol>`}</div>
-      <p>Call / WhatsApp +91 83479 17271 · Vadodara, Gujarat</p></section>`;
+      <p>Call / WhatsApp +91 83479 17271 · sapphireenterprise30@gmail.com · Vadodara, Gujarat</p></section>`;
     fams.forEach((f) => {
       const items = products.filter((p) => p.family === f.slug);
       html += `<section class="sheet"><h2>${esc(f.name)}</h2><p class="sub">${f.count} parts · ${esc(f.blurb)}</p><div class="grid">${items.map((p) => `

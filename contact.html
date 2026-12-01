@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Contact — Sapphire Enterprise</title>
-  <meta name="description" content="Call or WhatsApp Sapphire Enterprise sales on +91 83479 17271, or visit us in Vadodara.">
+  <meta name="description" content="Call or WhatsApp Sapphire Enterprise on +91 83479 17271, email sapphireenterprise30@gmail.com, or visit us in Vadodara.">
   <meta name="theme-color" content="#050913">
   <link rel="icon" href="img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -89,6 +89,7 @@
     const ways = [
       [I.phone, "Call or WhatsApp", CONTACT.phone, "Same number for both", CONTACT.phoneHref, ""],
       [I.chat, "WhatsApp chat", "Message us now", "Send photos of the part", CONTACT.whatsapp, "whatsapp"],
+      [I.mail, "Email", CONTACT.email, "Drawings, RFQs and documents", `mailto:${CONTACT.email}`, ""],
       [I.pin, "Factory", CONTACT.city, "Visits by appointment", "#map", ""],
     ];
     $("[data-ways]").innerHTML = ways.map(([ic, label, value, note, href, id]) => `<a class="way" href="${href}"${id ? ` id="${id}"` : ""}${href.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}><span class="ico">${ic}</span><div><small>${label}</small><strong>${esc(value)}</strong></div><em>${note}</em></a>`).join("");

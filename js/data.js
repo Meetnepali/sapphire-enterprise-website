@@ -77,7 +77,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X SQ 20mm",
    "finish": "Nickel Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-11.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-11.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-12",
@@ -90,7 +92,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X SQ 20mm",
    "finish": "Nickel Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-12.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-12.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-13",
@@ -103,7 +107,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X SQ 20mm",
    "finish": "Nickel Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-13.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-13.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-14",
@@ -116,7 +122,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X SQ 20mm",
    "finish": "Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-14.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-14.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-15",
@@ -129,7 +137,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X SQ 20mm",
    "finish": "Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-15.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-15.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-16",
@@ -142,7 +152,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X SQ 20mm",
    "finish": "Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-16.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-16.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-17",
@@ -155,7 +167,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X SQ 20mm",
    "finish": "Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-17.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-17.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-18",
@@ -168,7 +182,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X SQ 20mm",
    "finish": "Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-18.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-18.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-19",
@@ -181,7 +197,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X SQ 20mm",
    "finish": "Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-19.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-19.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-20",
@@ -194,7 +212,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X SQ 20mm",
    "finish": "Polyamide Knob, Chrome Plating Housing",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-20.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-20.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-21",
@@ -207,7 +227,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X SQ 20mm",
    "finish": "Polyamide Knob, Chrome Plating Housing",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-21.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-21.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-22",
@@ -220,7 +242,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X SQ 20mm",
    "finish": "Polyamide Knob, Chrome Plating Housing",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-22.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-22.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-23",
@@ -233,7 +257,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X SQ 20mm",
    "finish": "Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-23.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-23.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-24",
@@ -246,7 +272,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X SQ 19mm",
    "finish": "Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-24.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-24.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-25",
@@ -259,7 +287,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X SQ 18mm",
    "finish": "Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-25.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-25.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-26",
@@ -272,7 +302,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X SQ 20mm",
    "finish": "Black Powder Coated",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-26.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-26.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-27",
@@ -285,7 +317,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X Flat 18mm",
    "finish": "Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-27.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-27.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-28",
@@ -298,7 +332,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅18.5mm X SQ 16mm",
    "finish": "Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-28.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-28.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-29",
@@ -311,7 +347,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅16mm X SQ 14mm",
    "finish": "Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-29.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-29.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-29-1",
@@ -324,7 +362,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅16mm X SQ 14mm",
    "finish": "Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-29-1.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-29-1.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-30",
@@ -337,7 +377,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅18mm X Flat 16.5mm",
    "finish": "Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-30.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-30.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-31",
@@ -350,7 +392,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅15mm X SQ 13mm",
    "finish": "Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-31.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-31.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-32",
@@ -363,7 +407,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅15mm X SQ 13mm",
    "finish": "Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-32.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-32.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-33",
@@ -376,7 +422,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅19mm",
    "finish": "Zinc Yellow Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-33.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-33.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-34",
@@ -389,7 +437,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅19mm",
    "finish": "Zinc Yellow Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-34.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-34.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-35",
@@ -402,7 +452,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X SQ 20mm",
    "finish": "Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-35.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-35.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-36",
@@ -415,7 +467,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X SQ 20mm",
    "finish": "Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-36.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-36.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-37",
@@ -428,7 +482,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X SQ 20mm",
    "finish": "Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-37.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-37.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-38",
@@ -441,7 +497,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X SQ 20mm",
    "finish": "Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-38.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-38.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-39",
@@ -454,7 +512,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X SQ 20mm",
    "finish": "Chrome Plating - Cam",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-39.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-39.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-40",
@@ -467,7 +527,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X SQ 20mm",
    "finish": "Chrome Plating - Cam",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-40.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-40.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-41",
@@ -480,7 +542,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X SQ 20mm",
    "finish": "Chrome Plating - Cam",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-41.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-41.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-42",
@@ -493,7 +557,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X SQ 20mm",
    "finish": "Chrome Plating - Cam",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-42.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-42.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-43",
@@ -506,7 +572,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X SQ 20mm",
    "finish": "Black Powder Coated",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-43.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-43.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-44",
@@ -519,7 +587,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X SQ 20mm",
    "finish": "Polyamide",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-44.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-44.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-45",
@@ -532,7 +602,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X SQ 20mm",
    "finish": "Polyamide",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-45.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-45.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sel-46",
@@ -545,7 +617,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "∅22mm X SQ 20mm",
    "finish": "Polyamide",
    "busbar": "",
-   "img": "img/products/Images/PanelLocks/SEL-46.jpg"
+   "img": "img/products/Images/PanelLocks/SEL-46.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-11",
@@ -558,7 +632,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-11.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-11.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-11-1",
@@ -571,7 +647,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-11-1.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-11-1.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-11-ss",
@@ -584,7 +662,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-11-SS.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-11-SS.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-12",
@@ -597,7 +677,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-12.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-12.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-12-1",
@@ -610,7 +692,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-12-1.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-12-1.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-12-2",
@@ -623,7 +707,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-12-2.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-12-2.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-13",
@@ -636,7 +722,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Zinc White Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-13.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-13.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-14",
@@ -649,7 +737,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Zinc White Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-14.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-14.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-15",
@@ -662,7 +752,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Zinc Yellow Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-15.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-15.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-16",
@@ -675,7 +767,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-16.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-16.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-17",
@@ -688,7 +782,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Zinc Yellow Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-17.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-17.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-18",
@@ -701,7 +797,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Zinc Yellow Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-18.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-18.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-19",
@@ -714,7 +812,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Zinc Yellow Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-19.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-19.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-19-1",
@@ -727,7 +827,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-19-1.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-19-1.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-20",
@@ -740,7 +842,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Zinc Yellow Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-20.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-20.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-21",
@@ -753,7 +857,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Black Powder Coated",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-21.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-21.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-22",
@@ -766,7 +872,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-22.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-22.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-23",
@@ -779,7 +887,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Black Powder Coated",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-23.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-23.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-24",
@@ -792,7 +902,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Black Powder Coated",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-24.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-24.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-25",
@@ -805,7 +917,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Black Powder Coated",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-25.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-25.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-26",
@@ -818,7 +932,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Black Powder Coated",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-26.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-26.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-27",
@@ -831,7 +947,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Sand Blasting",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-27.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-27.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-28",
@@ -844,7 +962,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Polyamide",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-28.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-28.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-29",
@@ -857,7 +977,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Zinc White Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-29.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-29.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-30",
@@ -870,7 +992,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Zinc White Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-30.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-30.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-31",
@@ -883,7 +1007,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Zinc White Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-31.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-31.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-32",
@@ -896,7 +1022,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Zinc White Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-32.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-32.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-33",
@@ -909,7 +1037,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Zinc White Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-33.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-33.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-33-1",
@@ -922,7 +1052,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Zinc White Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-33-1.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-33-1.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seh-34",
@@ -935,7 +1067,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/PanelHinges/SEH-34.jpg"
+   "img": "img/products/Images/PanelHinges/SEH-34.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seb-11",
@@ -948,7 +1082,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "As Per Drawing",
    "busbar": "",
-   "img": "img/products/Images/TurningParts/SEB-11.jpg"
+   "img": "img/products/Images/TurningParts/SEB-11.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seb-12",
@@ -961,7 +1097,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "As Per Drawing",
    "busbar": "",
-   "img": "img/products/Images/TurningParts/SEB-12.jpg"
+   "img": "img/products/Images/TurningParts/SEB-12.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seb-13",
@@ -974,7 +1112,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "White Plating / As Per Drawing",
    "busbar": "",
-   "img": "img/products/Images/TurningParts/SEB-13.jpg"
+   "img": "img/products/Images/TurningParts/SEB-13.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seb-14",
@@ -987,7 +1127,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "White Plating",
    "busbar": "",
-   "img": "img/products/Images/TurningParts/SEB-14.jpg"
+   "img": "img/products/Images/TurningParts/SEB-14.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seb-15",
@@ -1000,7 +1142,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "White Plating",
    "busbar": "",
-   "img": "img/products/Images/TurningParts/SEB-15.jpg"
+   "img": "img/products/Images/TurningParts/SEB-15.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seb-16",
@@ -1013,7 +1157,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "White Plating",
    "busbar": "",
-   "img": "img/products/Images/TurningParts/SEB-16.jpg"
+   "img": "img/products/Images/TurningParts/SEB-16.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seb-17",
@@ -1026,7 +1172,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "White Plating",
    "busbar": "",
-   "img": "img/products/Images/TurningParts/SEB-17.jpg"
+   "img": "img/products/Images/TurningParts/SEB-17.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seb-18",
@@ -1039,7 +1187,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "White Plating",
    "busbar": "",
-   "img": "img/products/Images/TurningParts/SEB-18.jpg"
+   "img": "img/products/Images/TurningParts/SEB-18.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seb-19",
@@ -1052,7 +1202,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/TurningParts/SEB-19.jpg"
+   "img": "img/products/Images/TurningParts/SEB-19.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seb-20",
@@ -1065,7 +1217,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "White Plating",
    "busbar": "",
-   "img": "img/products/Images/TurningParts/SEB-20.jpg"
+   "img": "img/products/Images/TurningParts/SEB-20.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seb-21",
@@ -1078,7 +1232,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "White Plating",
    "busbar": "",
-   "img": "img/products/Images/TurningParts/SEB-21.jpg"
+   "img": "img/products/Images/TurningParts/SEB-21.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seb-22",
@@ -1091,7 +1247,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "White Plating",
    "busbar": "",
-   "img": "img/products/Images/TurningParts/SEB-22.jpg"
+   "img": "img/products/Images/TurningParts/SEB-22.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seb-23",
@@ -1104,7 +1262,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "White Plating",
    "busbar": "",
-   "img": "img/products/Images/TurningParts/SEB-23.jpg"
+   "img": "img/products/Images/TurningParts/SEB-23.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seb-24",
@@ -1117,7 +1277,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "White Plating",
    "busbar": "",
-   "img": "img/products/Images/TurningParts/SEB-24.jpg"
+   "img": "img/products/Images/TurningParts/SEB-24.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seb-25",
@@ -1130,7 +1292,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "White Plating",
    "busbar": "",
-   "img": "img/products/Images/TurningParts/SEB-25.jpg"
+   "img": "img/products/Images/TurningParts/SEB-25.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seb-26",
@@ -1143,7 +1307,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "White Plating",
    "busbar": "",
-   "img": "img/products/Images/TurningParts/SEB-26.jpg"
+   "img": "img/products/Images/TurningParts/SEB-26.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seb-27",
@@ -1156,7 +1322,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "White Plating",
    "busbar": "",
-   "img": "img/products/Images/TurningParts/SEB-27.jpg"
+   "img": "img/products/Images/TurningParts/SEB-27.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seb-28",
@@ -1169,7 +1337,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "White Plating",
    "busbar": "",
-   "img": "img/products/Images/TurningParts/SEB-28.jpg"
+   "img": "img/products/Images/TurningParts/SEB-28.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seb-29",
@@ -1182,7 +1352,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "White Plating",
    "busbar": "",
-   "img": "img/products/Images/TurningParts/SEB-29.jpg"
+   "img": "img/products/Images/TurningParts/SEB-29.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seb-29-1",
@@ -1195,7 +1367,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "White Plating",
    "busbar": "",
-   "img": "img/products/Images/TurningParts/SEB-29-1.jpg"
+   "img": "img/products/Images/TurningParts/SEB-29-1.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seb-29-2",
@@ -1208,7 +1382,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "White Plating",
    "busbar": "",
-   "img": "img/products/Images/TurningParts/SEB-29-2.jpg"
+   "img": "img/products/Images/TurningParts/SEB-29-2.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seb-29-3",
@@ -1221,7 +1397,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "White Plating",
    "busbar": "",
-   "img": "img/products/Images/TurningParts/SEB-29-3.jpg"
+   "img": "img/products/Images/TurningParts/SEB-29-3.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seb-29-4",
@@ -1234,7 +1412,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "White Plating",
    "busbar": "",
-   "img": "img/products/Images/TurningParts/SEB-29-4.jpg"
+   "img": "img/products/Images/TurningParts/SEB-29-4.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seb-29-5",
@@ -1247,7 +1427,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "White Plating",
    "busbar": "",
-   "img": "img/products/Images/TurningParts/SEB-29-5.jpg"
+   "img": "img/products/Images/TurningParts/SEB-29-5.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seb-29-6",
@@ -1260,7 +1442,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "White Plating",
    "busbar": "",
-   "img": "img/products/Images/TurningParts/SEB-29-6.jpg"
+   "img": "img/products/Images/TurningParts/SEB-29-6.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seb-29-7",
@@ -1273,7 +1457,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "White Plating",
    "busbar": "",
-   "img": "img/products/Images/TurningParts/SEB-29-7.jpg"
+   "img": "img/products/Images/TurningParts/SEB-29-7.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seb-29-8",
@@ -1286,7 +1472,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "White Plating",
    "busbar": "",
-   "img": "img/products/Thumbs/TurningParts/SEB-29-8.jpg"
+   "img": "img/products/Thumbs/TurningParts/SEB-29-8.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seb-29-9",
@@ -1299,7 +1487,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "White Plating",
    "busbar": "",
-   "img": "img/products/Thumbs/TurningParts/SEB-29-9.jpg"
+   "img": "img/products/Thumbs/TurningParts/SEB-29-9.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "set-11",
@@ -1312,7 +1502,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/ThreePointLocks/SET-11.jpg"
+   "img": "img/products/Images/ThreePointLocks/SET-11.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "set-12",
@@ -1325,7 +1517,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/ThreePointLocks/SET-12.jpg"
+   "img": "img/products/Images/ThreePointLocks/SET-12.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "set-13",
@@ -1338,7 +1532,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Chrome Plating / Black Powder Coated",
    "busbar": "",
-   "img": "img/products/Images/ThreePointLocks/SET-13.jpg"
+   "img": "img/products/Images/ThreePointLocks/SET-13.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "set-14",
@@ -1351,7 +1547,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Black Powder Coated",
    "busbar": "",
-   "img": "img/products/Images/ThreePointLocks/SET-14.jpg"
+   "img": "img/products/Images/ThreePointLocks/SET-14.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "set-15",
@@ -1364,7 +1562,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/ThreePointLocks/SET-15.jpg"
+   "img": "img/products/Images/ThreePointLocks/SET-15.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "set-16",
@@ -1377,7 +1577,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/ThreePointLocks/SET-16.jpg"
+   "img": "img/products/Images/ThreePointLocks/SET-16.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "set-17",
@@ -1390,7 +1592,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Black Powder Coated",
    "busbar": "",
-   "img": "img/products/Images/ThreePointLocks/SET-17.jpg"
+   "img": "img/products/Images/ThreePointLocks/SET-17.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "set-18",
@@ -1403,7 +1607,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Black Powder Coated",
    "busbar": "",
-   "img": "img/products/Images/ThreePointLocks/SET-18.jpg"
+   "img": "img/products/Images/ThreePointLocks/SET-18.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "set-19",
@@ -1416,7 +1622,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Black Powder Coated",
    "busbar": "",
-   "img": "img/products/Images/ThreePointLocks/SET-19.jpg"
+   "img": "img/products/Images/ThreePointLocks/SET-19.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "set-20",
@@ -1429,7 +1637,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Black Powder Coated",
    "busbar": "",
-   "img": "img/products/Images/ThreePointLocks/SET-20.jpg"
+   "img": "img/products/Images/ThreePointLocks/SET-20.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "set-21",
@@ -1442,7 +1652,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/ThreePointLocks/SET-21.jpg"
+   "img": "img/products/Images/ThreePointLocks/SET-21.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "set-22",
@@ -1455,7 +1667,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Black Powder Coated",
    "busbar": "",
-   "img": "img/products/Images/ThreePointLocks/SET-22.jpg"
+   "img": "img/products/Images/ThreePointLocks/SET-22.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "set-23",
@@ -1468,7 +1682,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "RAL 7035 / RAL 7032 Powder Coated",
    "busbar": "",
-   "img": "img/products/Images/ThreePointLocks/SET-23.jpg"
+   "img": "img/products/Images/ThreePointLocks/SET-23.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "set-24",
@@ -1481,7 +1697,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Grey Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/ThreePointLocks/SET-24.jpg"
+   "img": "img/products/Images/ThreePointLocks/SET-24.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "set-25",
@@ -1494,7 +1712,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Black Powder Coated",
    "busbar": "",
-   "img": "img/products/Images/ThreePointLocks/SET-25.jpg"
+   "img": "img/products/Images/ThreePointLocks/SET-25.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "set-26",
@@ -1507,7 +1727,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/ThreePointLocks/SET-26.jpg"
+   "img": "img/products/Images/ThreePointLocks/SET-26.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "set-27",
@@ -1520,7 +1742,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Grey Chrome Plating, Black Powder Coating",
    "busbar": "",
-   "img": "img/products/Images/ThreePointLocks/SET-27.jpg"
+   "img": "img/products/Images/ThreePointLocks/SET-27.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "set-28",
@@ -1533,7 +1757,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/ThreePointLocks/SET-28.jpg"
+   "img": "img/products/Images/ThreePointLocks/SET-28.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "set-29",
@@ -1546,7 +1772,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Grey Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/ThreePointLocks/SET-29.jpg"
+   "img": "img/products/Images/ThreePointLocks/SET-29.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "set-30",
@@ -1559,7 +1787,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/ThreePointLocks/SET-30.jpg"
+   "img": "img/products/Images/ThreePointLocks/SET-30.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "set-31",
@@ -1572,7 +1802,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Chrome Plating / Black Powder Coated",
    "busbar": "",
-   "img": "img/products/Images/ThreePointLocks/SET-31.jpg"
+   "img": "img/products/Images/ThreePointLocks/SET-31.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "set-32",
@@ -1585,7 +1817,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Black Powder Coated",
    "busbar": "",
-   "img": "img/products/Images/ThreePointLocks/SET-32.jpg"
+   "img": "img/products/Images/ThreePointLocks/SET-32.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "set-33",
@@ -1598,7 +1832,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Black",
    "busbar": "",
-   "img": "img/products/Images/ThreePointLocks/SET-33.jpg"
+   "img": "img/products/Images/ThreePointLocks/SET-33.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "set-34",
@@ -1611,7 +1847,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Black Powder Coated",
    "busbar": "",
-   "img": "img/products/Images/ThreePointLocks/SET-34.jpg"
+   "img": "img/products/Images/ThreePointLocks/SET-34.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "buttonknobfemale",
@@ -1624,7 +1862,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Polish",
    "busbar": "",
-   "img": "img/products/Images/PanelKnobs/ButtonknobFemale.jpg"
+   "img": "img/products/Images/PanelKnobs/ButtonknobFemale.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "3starknobfemale",
@@ -1637,7 +1877,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Polish",
    "busbar": "",
-   "img": "img/products/Images/PanelKnobs/3StarKnobFemale.jpg"
+   "img": "img/products/Images/PanelKnobs/3StarKnobFemale.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "4starknobfemale",
@@ -1650,7 +1892,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Polish",
    "busbar": "",
-   "img": "img/products/Images/PanelKnobs/4StarKnobFemale.jpg"
+   "img": "img/products/Images/PanelKnobs/4StarKnobFemale.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "5starknobfemale",
@@ -1663,7 +1907,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Polish",
    "busbar": "",
-   "img": "img/products/Images/PanelKnobs/5StarKnobFemale.jpg"
+   "img": "img/products/Images/PanelKnobs/5StarKnobFemale.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "6starknobfemale",
@@ -1676,7 +1922,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Polish",
    "busbar": "",
-   "img": "img/products/Images/PanelKnobs/6StarKnobFemale.jpg"
+   "img": "img/products/Images/PanelKnobs/6StarKnobFemale.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "7starknobfemale",
@@ -1689,7 +1937,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Polish",
    "busbar": "",
-   "img": "img/products/Images/PanelKnobs/7StarKnobFemale.jpg"
+   "img": "img/products/Images/PanelKnobs/7StarKnobFemale.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "8starknobfemale",
@@ -1702,7 +1952,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Polish",
    "busbar": "",
-   "img": "img/products/Images/PanelKnobs/8StarKnobFemale.jpg"
+   "img": "img/products/Images/PanelKnobs/8StarKnobFemale.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "buttonknobmale",
@@ -1715,7 +1967,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Polish",
    "busbar": "",
-   "img": "img/products/Images/PanelKnobs/ButtonknobMale.jpg"
+   "img": "img/products/Images/PanelKnobs/ButtonknobMale.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "3starknobmale",
@@ -1728,7 +1982,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Polish",
    "busbar": "",
-   "img": "img/products/Images/PanelKnobs/3StarKnobMale.jpg"
+   "img": "img/products/Images/PanelKnobs/3StarKnobMale.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "4starknobmale",
@@ -1741,7 +1997,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Polish",
    "busbar": "",
-   "img": "img/products/Images/PanelKnobs/4StarKnobMale.jpg"
+   "img": "img/products/Images/PanelKnobs/4StarKnobMale.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "5starknobmale",
@@ -1754,7 +2012,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Polish",
    "busbar": "",
-   "img": "img/products/Images/PanelKnobs/5StarKnobMale.jpg"
+   "img": "img/products/Images/PanelKnobs/5StarKnobMale.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "6starknobmale",
@@ -1767,7 +2027,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Polish",
    "busbar": "",
-   "img": "img/products/Images/PanelKnobs/6StarKnobMale.jpg"
+   "img": "img/products/Images/PanelKnobs/6StarKnobMale.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "7starknobmale",
@@ -1780,7 +2042,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Polish",
    "busbar": "",
-   "img": "img/products/Images/PanelKnobs/7StarKnobMale.jpg"
+   "img": "img/products/Images/PanelKnobs/7StarKnobMale.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "8starknobmale",
@@ -1793,7 +2057,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Polish",
    "busbar": "",
-   "img": "img/products/Images/PanelKnobs/8StarKnobMale.jpg"
+   "img": "img/products/Images/PanelKnobs/8StarKnobMale.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "handle",
@@ -1806,7 +2072,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Polish",
    "busbar": "",
-   "img": "img/products/Images/PanelKnobs/Handle.jpg"
+   "img": "img/products/Images/PanelKnobs/Handle.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "ctypehandle",
@@ -1819,7 +2087,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Polish",
    "busbar": "",
-   "img": "img/products/Images/PanelKnobs/CTypeHandle.jpg"
+   "img": "img/products/Images/PanelKnobs/CTypeHandle.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "flynut",
@@ -1832,7 +2102,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Polish",
    "busbar": "",
-   "img": "img/products/Images/PanelKnobs/FlyNut.jpg"
+   "img": "img/products/Images/PanelKnobs/FlyNut.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "fulltaper",
@@ -1845,7 +2117,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Polish",
    "busbar": "",
-   "img": "img/products/Images/PanelKnobs/FullTaper.jpg"
+   "img": "img/products/Images/PanelKnobs/FullTaper.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "ballknob",
@@ -1858,7 +2132,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Polish",
    "busbar": "",
-   "img": "img/products/Images/PanelKnobs/BallKnob.jpg"
+   "img": "img/products/Images/PanelKnobs/BallKnob.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "adjustablehandlefemale",
@@ -1871,7 +2147,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Polish",
    "busbar": "",
-   "img": "img/products/Images/PanelKnobs/AdjustableHanndleFemale.jpg"
+   "img": "img/products/Images/PanelKnobs/AdjustableHanndleFemale.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "adjustablehandlemale",
@@ -1884,7 +2162,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Polish",
    "busbar": "",
-   "img": "img/products/Images/PanelKnobs/AdjustableHandleMale.jpg"
+   "img": "img/products/Images/PanelKnobs/AdjustableHandleMale.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seobs-size-27mm",
@@ -1897,7 +2177,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "15 X 03, 12 X 06",
-   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg"
+   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seobs-size-30mm",
@@ -1910,7 +2192,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "20 X 03, 18 X 06, 16 X 03",
-   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-2.jpg"
+   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-2.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seobs-size-35mm",
@@ -1923,7 +2207,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "20 X 06, 25 X 03",
-   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg"
+   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seobs-size-41mm",
@@ -1936,7 +2222,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "25 X 06, 25 X 09",
-   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg"
+   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seobs-size-48mm",
@@ -1949,7 +2237,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "30 X 06, 30 X 10, 25 X 12",
-   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg"
+   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seobs-size-55mm",
@@ -1962,7 +2252,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "30 X 12, 32 X 10, 25 X 12",
-   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg"
+   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seobs-size-61mm",
@@ -1975,7 +2267,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "40 X 10, 40 X 06, 38 X 09, 38 X 12",
-   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg"
+   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seobs-size-73mm",
@@ -1988,7 +2282,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "50 X 06",
-   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg"
+   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seobs-size-81mm",
@@ -2001,7 +2297,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "50 X 10, 60 X 10, 60 X 12",
-   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg"
+   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seobs-size-93mm",
@@ -2014,7 +2312,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "60 X 06, 65 X 10, 75 X 06",
-   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg"
+   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seobs-size-103mm",
@@ -2027,7 +2327,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "75 X 12",
-   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg"
+   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seobs-size-110mm",
@@ -2040,7 +2342,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "85 X 10, 85 X 12, 90 X 12, 90 X 06",
-   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg"
+   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seobs-size-128mm",
@@ -2053,7 +2357,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "100 X 06, 100 X 09",
-   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg"
+   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seobs-size-140mm",
@@ -2066,7 +2372,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "100 X 12",
-   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg"
+   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seobs-size-170mm",
@@ -2079,7 +2387,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "125 X 06, 125 X 10, 120 X 06, 120 X 12",
-   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg"
+   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seobs-size-190mm",
@@ -2092,7 +2402,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "150 X 06, 150 X 10",
-   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg"
+   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seobs-size-210mm",
@@ -2105,7 +2417,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "175 X 06, 175 X 10, 175 X 12",
-   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg"
+   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seobs-size-230mm",
@@ -2118,7 +2432,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "200 X 06, 200 X 12",
-   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg"
+   "img": "img/products/Thumbs/OtherAccessories/BusbarSleeves/SEOBS-1.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sei-11",
@@ -2131,7 +2447,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/BusbarSupports/SEI-11.jpg"
+   "img": "img/products/Images/BusbarSupports/SEI-11.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sei-12",
@@ -2144,7 +2462,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/BusbarSupports/SEI-12.jpg"
+   "img": "img/products/Images/BusbarSupports/SEI-12.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sei-13",
@@ -2157,7 +2477,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/BusbarSupports/SEI-13.jpg"
+   "img": "img/products/Images/BusbarSupports/SEI-13.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sei-14",
@@ -2170,7 +2492,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/BusbarSupports/SEI-14.jpg"
+   "img": "img/products/Images/BusbarSupports/SEI-14.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sei-14-1",
@@ -2183,7 +2507,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/BusbarSupports/SEI-14-1.jpg"
+   "img": "img/products/Images/BusbarSupports/SEI-14-1.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sei-15",
@@ -2196,7 +2522,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/BusbarSupports/SEI-15.jpg"
+   "img": "img/products/Images/BusbarSupports/SEI-15.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sei-16",
@@ -2209,7 +2537,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/BusbarSupports/SEI-16.jpg"
+   "img": "img/products/Images/BusbarSupports/SEI-16.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sei-17",
@@ -2222,7 +2552,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/BusbarSupports/SEI-17.jpg"
+   "img": "img/products/Images/BusbarSupports/SEI-17.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sei-18",
@@ -2235,7 +2567,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/BusbarSupports/SEI-18.jpg"
+   "img": "img/products/Images/BusbarSupports/SEI-18.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sei-19",
@@ -2248,7 +2582,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/BusbarSupports/SEI-19.jpg"
+   "img": "img/products/Images/BusbarSupports/SEI-19.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sei-20",
@@ -2261,7 +2597,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/BusbarSupports/SEI-20.jpg"
+   "img": "img/products/Images/BusbarSupports/SEI-20.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sei-21",
@@ -2274,7 +2612,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/BusbarSupports/SEI-21.jpg"
+   "img": "img/products/Images/BusbarSupports/SEI-21.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sei-22",
@@ -2287,7 +2627,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/BusbarSupports/SEI-22.jpg"
+   "img": "img/products/Images/BusbarSupports/SEI-22.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sek-11",
@@ -2300,7 +2642,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelKeys/SEK-11.jpg"
+   "img": "img/products/Images/PanelKeys/SEK-11.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sek-12",
@@ -2313,7 +2657,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelKeys/SEK-12.jpg"
+   "img": "img/products/Images/PanelKeys/SEK-12.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sek-13",
@@ -2326,7 +2672,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelKeys/SEK-13.jpg"
+   "img": "img/products/Images/PanelKeys/SEK-13.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sek-14",
@@ -2339,7 +2687,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelKeys/SEK-14.jpg"
+   "img": "img/products/Images/PanelKeys/SEK-14.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sek-15",
@@ -2352,7 +2702,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelKeys/SEK-15.jpg"
+   "img": "img/products/Images/PanelKeys/SEK-15.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sek-16",
@@ -2365,7 +2717,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Chrome Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelKeys/SEK-16.jpg"
+   "img": "img/products/Images/PanelKeys/SEK-16.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sek-17",
@@ -2378,7 +2732,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Sand Blasting",
    "busbar": "",
-   "img": "img/products/Images/PanelKeys/SEK-17.jpg"
+   "img": "img/products/Images/PanelKeys/SEK-17.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sek-18",
@@ -2391,7 +2747,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Sand Blasting",
    "busbar": "",
-   "img": "img/products/Images/PanelKeys/SEK-18.jpg"
+   "img": "img/products/Images/PanelKeys/SEK-18.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sek-19",
@@ -2404,7 +2762,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Sand Blasting",
    "busbar": "",
-   "img": "img/products/Images/PanelKeys/SEK-19.jpg"
+   "img": "img/products/Images/PanelKeys/SEK-19.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sek-20",
@@ -2417,7 +2777,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "Zinc Yellow Plating",
    "busbar": "",
-   "img": "img/products/Images/PanelKeys/SEK-20.jpg"
+   "img": "img/products/Images/PanelKeys/SEK-20.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sek-21",
@@ -2430,7 +2792,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/PanelKeys/SEK-21.jpg"
+   "img": "img/products/Images/PanelKeys/SEK-21.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "sek-22",
@@ -2443,7 +2807,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Images/PanelKeys/SEK-22.jpg"
+   "img": "img/products/Images/PanelKeys/SEK-22.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seoeb-1",
@@ -2456,7 +2822,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Thumbs/OtherAccessories/EyeBolts/SEOEB-1.jpg"
+   "img": "img/products/Thumbs/OtherAccessories/EyeBolts/SEOEB-1.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   },
   {
    "id": "seorg-1",
@@ -2469,7 +2837,9 @@ window.SAPPHIRE_DATA = {
    "cutout": "",
    "finish": "",
    "busbar": "",
-   "img": "img/products/Thumbs/OtherAccessories/RubberGrommet/SEORG-1.jpg"
+   "img": "img/products/Thumbs/OtherAccessories/RubberGrommet/SEORG-1.jpg",
+   "gallery": [],
+   "sizeImgs": {}
   }
  ]
 };
